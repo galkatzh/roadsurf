@@ -1,8 +1,8 @@
 {
   "source": "https://booking.roadsurfer.com/en/rally/",
-  "scraped_at": "2026-12-17T11:12:48+00:00",
+  "scraped_at": "2026-12-18T10:48:19+00:00",
   "station_count": 112,
-  "ride_count": 755,
+  "ride_count": 749,
   "rides": [
     {
       "route": "Aachen -> Brussels",
@@ -4571,55 +4571,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=51"
     },
     {
-      "route": "Berlin-Schönefeld -> Stuttgart",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 51,
-        "name": "Berlin-Schönefeld",
-        "address": "Am Pechpfuhl 4",
-        "zip": "12529",
-        "city": "Berlin",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 52.3680875,
-        "longitude": 13.5614071,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/hqFQuRqvTDUu3ZfJ6",
-        "search_tags": [
-          "ber",
-          "schönefeld",
-          "brandenburg"
-        ]
-      },
-      "dropoff": {
-        "id": 5,
-        "name": "Stuttgart",
-        "address": "Ostheimer Weg 15, 70825 Korntal-Münchingen",
-        "zip": "70825",
-        "city": "Stuttgart",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.8292697,
-        "longitude": 9.1324477,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/sUAWdwzFcLxgrthq9",
-        "search_tags": [
-          "str",
-          "baden-württemberg",
-          "swabia",
-          "schwaben"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-11T00:00:00+00:00",
-          "end_date": "2027-01-18T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=51"
-    },
-    {
       "route": "Berlin-Schönefeld -> Turin",
       "trip_type": "one-way",
       "pickup": {
@@ -5083,13 +5034,8 @@
           "steiermark"
         ]
       },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-23T00:00:00+00:00",
-          "end_date": "2027-01-30T00:00:00+00:00"
-        }
-      ],
+      "available": false,
+      "available_timeframes": [],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=91"
     },
     {
@@ -5980,8 +5926,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -6257,10 +6203,6 @@
       },
       "available": true,
       "available_timeframes": [
-        {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
-        },
         {
           "start_date": "2026-12-28T00:00:00+00:00",
           "end_date": "2027-01-04T00:00:00+00:00"
@@ -7907,8 +7849,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-24T00:00:00+00:00",
-          "end_date": "2026-12-31T00:00:00+00:00"
+          "start_date": "2026-12-28T00:00:00+00:00",
+          "end_date": "2027-01-04T00:00:00+00:00"
         },
         {
           "start_date": "2027-01-23T00:00:00+00:00",
@@ -8086,6 +8028,64 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=55"
     },
     {
+      "route": "Bremen -> Lille",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 55,
+        "name": "Bremen",
+        "address": "Westerfeld 19",
+        "zip": "28844",
+        "city": "Weyhe",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 53.068,
+        "longitude": 8.948,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/V6ZaU93LLArJhpbq6",
+        "search_tags": [
+          "bre",
+          "lower saxony",
+          "niedersachsen",
+          "northern germany",
+          "norddeutschland"
+        ]
+      },
+      "dropoff": {
+        "id": 87,
+        "name": "Lille",
+        "address": "18 Rue du Luyot",
+        "zip": "59113",
+        "city": "Seclin",
+        "country_code": "FR",
+        "country": "France",
+        "latitude": 50.5614687,
+        "longitude": 3.040016,
+        "timezone": "Europe/Paris",
+        "google_maps": "https://maps.app.goo.gl/6p1pq321vjinVSQHA",
+        "search_tags": [
+          "lil",
+          "hauts-de-france",
+          "nord",
+          "flanders",
+          "flandre",
+          "belgique",
+          "dunkerque",
+          "tourcoing",
+          "calais",
+          "bruges",
+          "wallonie"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-29T00:00:00+00:00",
+          "end_date": "2027-01-05T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=55"
+    },
+    {
       "route": "Bremen -> Venice",
       "trip_type": "one-way",
       "pickup": {
@@ -8247,10 +8247,6 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
-        },
-        {
           "start_date": "2026-12-28T00:00:00+00:00",
           "end_date": "2027-01-04T00:00:00+00:00"
         },
@@ -8410,81 +8406,6 @@
         {
           "start_date": "2027-02-05T00:00:00+00:00",
           "end_date": "2027-02-12T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=42"
-    },
-    {
-      "route": "Brussels -> Strasbourg",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 42,
-        "name": "Brussels",
-        "address": "Bergensesteenweg 764a",
-        "zip": "1600",
-        "city": "Sint-Pieters-Leeuw",
-        "country_code": "BE",
-        "country": "Belgium",
-        "latitude": 50.856,
-        "longitude": 4.348,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/JWb2AEkSyzkm2NsV8",
-        "search_tags": [
-          "bru",
-          "flanders",
-          "wallonia",
-          "vlaanderen",
-          "wallonie",
-          "flandre",
-          "ghent",
-          "gent",
-          "gand",
-          "charleroi"
-        ]
-      },
-      "dropoff": {
-        "id": 49,
-        "name": "Strasbourg",
-        "address": "10 rue de la Rochelle",
-        "zip": "67100",
-        "city": "Strasbourg",
-        "country_code": "FR",
-        "country": "France",
-        "latitude": 48.597,
-        "longitude": 7.718,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/ZVFtSx5Wnu3hqDCn6",
-        "search_tags": [
-          "sxb",
-          "alsace",
-          "grand est",
-          "bas-rhin",
-          "colmar",
-          "black forest",
-          "foret noire",
-          "metz",
-          "nancy",
-          "offenburg",
-          "baden-baden"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-11T00:00:00+00:00",
-          "end_date": "2027-01-18T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-16T00:00:00+00:00",
-          "end_date": "2027-01-23T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-18T00:00:00+00:00",
-          "end_date": "2027-01-25T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=42"
@@ -8738,6 +8659,77 @@
         {
           "start_date": "2027-01-28T00:00:00+00:00",
           "end_date": "2027-02-04T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=42"
+    },
+    {
+      "route": "Brussels -> Strasbourg",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 42,
+        "name": "Brussels",
+        "address": "Bergensesteenweg 764a",
+        "zip": "1600",
+        "city": "Sint-Pieters-Leeuw",
+        "country_code": "BE",
+        "country": "Belgium",
+        "latitude": 50.856,
+        "longitude": 4.348,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/JWb2AEkSyzkm2NsV8",
+        "search_tags": [
+          "bru",
+          "flanders",
+          "wallonia",
+          "vlaanderen",
+          "wallonie",
+          "flandre",
+          "ghent",
+          "gent",
+          "gand",
+          "charleroi"
+        ]
+      },
+      "dropoff": {
+        "id": 49,
+        "name": "Strasbourg",
+        "address": "10 rue de la Rochelle",
+        "zip": "67100",
+        "city": "Strasbourg",
+        "country_code": "FR",
+        "country": "France",
+        "latitude": 48.597,
+        "longitude": 7.718,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/ZVFtSx5Wnu3hqDCn6",
+        "search_tags": [
+          "sxb",
+          "alsace",
+          "grand est",
+          "bas-rhin",
+          "colmar",
+          "black forest",
+          "foret noire",
+          "metz",
+          "nancy",
+          "offenburg",
+          "baden-baden"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-11T00:00:00+00:00",
+          "end_date": "2027-01-18T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-16T00:00:00+00:00",
+          "end_date": "2027-01-23T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-18T00:00:00+00:00",
+          "end_date": "2027-01-25T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=42"
@@ -9656,56 +9648,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-19T00:00:00+00:00",
-          "end_date": "2026-12-26T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=4"
-    },
-    {
-      "route": "Cologne-Dusseldorf -> Marburg",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 4,
-        "name": "Cologne-Dusseldorf",
-        "address": "Norfer Straße 6, 41539 Dormagen",
-        "zip": "41539",
-        "city": "Dormagen",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 51.1085536,
-        "longitude": 6.824684,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/H6R8x54k9NXAN4Ag8",
-        "search_tags": [
-          "cgn",
-          "dus",
-          "north rhine-westphalia",
-          "nordrhein-westfalen",
-          "nrw",
-          "rhineland",
-          "rheinland"
-        ]
-      },
-      "dropoff": {
-        "id": 22,
-        "name": "Marburg",
-        "address": "Afföllerstraße 90B",
-        "zip": "35039",
-        "city": "Marburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.8299781,
-        "longitude": 8.7707884,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
-        "search_tags": []
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
+          "start_date": "2026-12-23T00:00:00+00:00",
+          "end_date": "2026-12-30T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=4"
@@ -10070,8 +10014,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -10148,8 +10092,21 @@
           "alpen"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-14T00:00:00+00:00",
+          "end_date": "2027-01-21T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-28T00:00:00+00:00",
+          "end_date": "2027-02-04T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-02-06T00:00:00+00:00",
+          "end_date": "2027-02-13T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=10"
     },
     {
@@ -10199,8 +10156,13 @@
           "la rochelle"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-24T00:00:00+00:00",
+          "end_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=10"
     },
     {
@@ -10288,8 +10250,21 @@
           "brandenburg"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-14T00:00:00+00:00",
+          "end_date": "2027-01-21T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-16T00:00:00+00:00",
+          "end_date": "2027-01-23T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-25T00:00:00+00:00",
+          "end_date": "2027-02-01T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=10"
     },
     {
@@ -10336,8 +10311,13 @@
           "rheinland"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-18T00:00:00+00:00",
+          "end_date": "2027-01-25T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=10"
     },
     {
@@ -10380,8 +10360,17 @@
           "sachsen"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-13T00:00:00+00:00",
+          "end_date": "2027-01-20T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-21T00:00:00+00:00",
+          "end_date": "2027-01-28T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=10"
     },
     {
@@ -13094,8 +13083,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -15014,10 +15003,6 @@
           "end_date": "2026-12-29T00:00:00+00:00"
         },
         {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
-        },
-        {
           "start_date": "2027-01-21T00:00:00+00:00",
           "end_date": "2027-01-28T00:00:00+00:00"
         },
@@ -15144,8 +15129,17 @@
           "lago di garda"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-14T00:00:00+00:00",
+          "end_date": "2027-01-21T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-20T00:00:00+00:00",
+          "end_date": "2027-01-27T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=9"
     },
     {
@@ -15196,8 +15190,13 @@
           "moselle"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-19T00:00:00+00:00",
+          "end_date": "2027-01-26T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=9"
     },
     {
@@ -15252,8 +15251,13 @@
           "valence"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-22T00:00:00+00:00",
+          "end_date": "2026-12-29T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=9"
     },
     {
@@ -15303,8 +15307,13 @@
           "niedersachsen"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-23T00:00:00+00:00",
+          "end_date": "2027-01-30T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=9"
     },
     {
@@ -15361,8 +15370,13 @@
           "charleroi"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-22T00:00:00+00:00",
+          "end_date": "2026-12-29T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=9"
     },
     {
@@ -15413,8 +15427,17 @@
           "alpen"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-22T00:00:00+00:00",
+          "end_date": "2026-12-29T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-21T00:00:00+00:00",
+          "end_date": "2027-01-28T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=9"
     },
     {
@@ -15757,10 +15780,6 @@
       },
       "available": true,
       "available_timeframes": [
-        {
-          "start_date": "2027-01-19T00:00:00+00:00",
-          "end_date": "2027-01-26T00:00:00+00:00"
-        },
         {
           "start_date": "2027-01-21T00:00:00+00:00",
           "end_date": "2027-01-28T00:00:00+00:00"
@@ -16425,60 +16444,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=29"
     },
     {
-      "route": "Geneva-Pays de Gex (France) -> Munich",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 29,
-        "name": "Geneva-Pays de Gex (France)",
-        "address": "133 Chemin de Baritella, 01630\t Saint-Jean-de-Gonville",
-        "zip": "01630",
-        "city": "Saint-Jean-de-Gonville",
-        "country_code": "FR",
-        "country": "France",
-        "latitude": 46.204,
-        "longitude": 5.961,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/q5wSAH7MrWBLNGeZ9",
-        "search_tags": [
-          "gva",
-          "pays de gex",
-          "haute-savoie",
-          "french alps",
-          "suisse romande",
-          "chamonix",
-          "grenoble"
-        ]
-      },
-      "dropoff": {
-        "id": 1,
-        "name": "Munich",
-        "address": "Ingolstädterstr. 172",
-        "zip": "80939",
-        "city": "Munich",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.204,
-        "longitude": 11.586,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/L8kz8j4KnHcphZJZ6",
-        "search_tags": [
-          "muc",
-          "bavaria",
-          "bayern",
-          "oberbayern",
-          "upper bavaria"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-22T00:00:00+00:00",
-          "end_date": "2027-01-29T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=29"
-    },
-    {
       "route": "Gothenburg -> Hamburg",
       "trip_type": "one-way",
       "pickup": {
@@ -17114,10 +17079,6 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
-        },
-        {
           "start_date": "2027-01-16T00:00:00+00:00",
           "end_date": "2027-01-23T00:00:00+00:00"
         },
@@ -17290,8 +17251,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
+          "start_date": "2026-12-28T00:00:00+00:00",
+          "end_date": "2027-01-04T00:00:00+00:00"
         },
         {
           "start_date": "2027-01-15T00:00:00+00:00",
@@ -17756,55 +17717,6 @@
         {
           "start_date": "2026-12-22T00:00:00+00:00",
           "end_date": "2026-12-29T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=37"
-    },
-    {
-      "route": "Graz -> Karlsruhe",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 37,
-        "name": "Graz",
-        "address": "Maggstraße 19, 8042 Graz",
-        "zip": "8042",
-        "city": "Graz",
-        "country_code": "AT",
-        "country": "Austria",
-        "latitude": 47.071,
-        "longitude": 15.404,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/QHEWicmuBDJZp7EP7",
-        "search_tags": [
-          "grz",
-          "styria",
-          "steiermark"
-        ]
-      },
-      "dropoff": {
-        "id": 110,
-        "name": "Karlsruhe",
-        "address": "Nobelstr. 16/16a",
-        "zip": "76275",
-        "city": "Ettlingen",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.9969877,
-        "longitude": 8.3472351,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
-        "search_tags": [
-          "baden",
-          "baden-württemberg",
-          "upper rhine",
-          "oberrhein"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-24T00:00:00+00:00",
-          "end_date": "2026-12-31T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=37"
@@ -18847,56 +18759,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=65"
     },
     {
-      "route": "Hamburg Airport -> Berlin-Schönefeld",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 65,
-        "name": "Hamburg Airport",
-        "address": "Appelhoff 3",
-        "zip": "22309",
-        "city": "Hamburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 53.6089473,
-        "longitude": 10.0589276,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/LVSqB5jh7i7BDqFy5",
-        "search_tags": [
-          "ham",
-          "fuhlsbüttel",
-          "schleswig-holstein",
-          "northern germany",
-          "norddeutschland"
-        ]
-      },
-      "dropoff": {
-        "id": 51,
-        "name": "Berlin-Schönefeld",
-        "address": "Am Pechpfuhl 4",
-        "zip": "12529",
-        "city": "Berlin",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 52.3680875,
-        "longitude": 13.5614071,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/hqFQuRqvTDUu3ZfJ6",
-        "search_tags": [
-          "ber",
-          "schönefeld",
-          "brandenburg"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-22T00:00:00+00:00",
-          "end_date": "2027-01-29T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=65"
-    },
-    {
       "route": "Hamburg Airport -> Bremen",
       "trip_type": "one-way",
       "pickup": {
@@ -19276,8 +19138,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -19508,55 +19370,6 @@
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=7"
-    },
-    {
-      "route": "Heidelberg -> Erfurt",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 79,
-        "name": "Heidelberg",
-        "address": "Hebelstraße 7",
-        "zip": "69115",
-        "city": "Heidelberg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 49.447,
-        "longitude": 8.574,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/oN6fZXnXxM5AFziHA",
-        "search_tags": [
-          "baden-württemberg",
-          "neckar",
-          "rhine-neckar",
-          "rhein-neckar"
-        ]
-      },
-      "dropoff": {
-        "id": 90,
-        "name": "Erfurt",
-        "address": "Alte Mittelhäuser Straße 17-19",
-        "zip": "99091",
-        "city": "Erfurt",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.9853114,
-        "longitude": 11.0287228,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/H2rFy2nUFWdRFPvQ6",
-        "search_tags": [
-          "erf",
-          "thuringia",
-          "thüringen"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=79"
     },
     {
       "route": "Heidelberg -> Leipzig",
@@ -20202,13 +20015,8 @@
           "brandenburg"
         ]
       },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-11T00:00:00+00:00",
-          "end_date": "2027-01-18T00:00:00+00:00"
-        }
-      ],
+      "available": false,
+      "available_timeframes": [],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=46"
     },
     {
@@ -20254,21 +20062,8 @@
           "donau"
         ]
       },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-11T00:00:00+00:00",
-          "end_date": "2027-01-18T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-14T00:00:00+00:00",
-          "end_date": "2027-01-21T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-28T00:00:00+00:00",
-          "end_date": "2027-02-04T00:00:00+00:00"
-        }
-      ],
+      "available": false,
+      "available_timeframes": [],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=46"
     },
     {
@@ -20316,65 +20111,8 @@
           "rheinland"
         ]
       },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-02-06T00:00:00+00:00",
-          "end_date": "2027-02-13T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=46"
-    },
-    {
-      "route": "Innsbruck-Wiesing -> Lindau-Wangen",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 46,
-        "name": "Innsbruck-Wiesing",
-        "address": "Tiergarten 603",
-        "zip": "6210",
-        "city": "Wiesing",
-        "country_code": "AT",
-        "country": "Austria",
-        "latitude": 47.3916345,
-        "longitude": 11.7821444,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/MLFLLVE4gbF8mxRbA",
-        "search_tags": [
-          "inn",
-          "tyrol",
-          "tirol",
-          "alps",
-          "alpen"
-        ]
-      },
-      "dropoff": {
-        "id": 117,
-        "name": "Lindau-Wangen",
-        "address": "Ebnetstraße 31",
-        "zip": "88239",
-        "city": "Wangen",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 47.5019955,
-        "longitude": 9.7317079,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/CoFkNx1PRbbXaRBz9",
-        "search_tags": [
-          "lake constance",
-          "bodensee",
-          "allgäu",
-          "bavaria",
-          "bayern"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-11T00:00:00+00:00",
-          "end_date": "2027-01-18T00:00:00+00:00"
-        }
-      ],
+      "available": false,
+      "available_timeframes": [],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=46"
     },
     {
@@ -20420,17 +20158,8 @@
           "mittelfranken"
         ]
       },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-25T00:00:00+00:00",
-          "end_date": "2027-02-01T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-02-01T00:00:00+00:00",
-          "end_date": "2027-02-08T00:00:00+00:00"
-        }
-      ],
+      "available": false,
+      "available_timeframes": [],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=46"
     },
     {
@@ -20477,13 +20206,18 @@
           "bayern"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-24T00:00:00+00:00",
+          "end_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=46"
     },
     {
-      "route": "Karlsruhe -> Karlsruhe",
-      "trip_type": "round-trip",
+      "route": "Karlsruhe -> Bilbao",
+      "trip_type": "one-way",
       "pickup": {
         "id": 110,
         "name": "Karlsruhe",
@@ -20504,31 +20238,310 @@
         ]
       },
       "dropoff": {
-        "id": 110,
-        "name": "Karlsruhe",
-        "address": "Nobelstr. 16/16a",
-        "zip": "76275",
-        "city": "Ettlingen",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.9969877,
-        "longitude": 8.3472351,
+        "id": 40,
+        "name": "Bilbao",
+        "address": "Polígono Ugaldeguren 3, Parcela 18-1 Elemento 2",
+        "zip": "48170 Zamudio Bizkaia",
+        "city": "Bilbao",
+        "country_code": "ES",
+        "country": "Spain",
+        "latitude": 43.2876667,
+        "longitude": -2.878791,
         "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
+        "google_maps": "https://goo.gl/maps/3YBYjg8cNp3D585P8",
         "search_tags": [
-          "baden",
-          "baden-württemberg",
-          "upper rhine",
-          "oberrhein"
+          "bio",
+          "basque country",
+          "país vasco",
+          "euskadi",
+          "bilbao airport",
+          "aeropuerto bilbao",
+          "bilbo aireportua",
+          "bilbo",
+          "bizkaia",
+          "vizcaya",
+          "san sebastian",
+          "donosti",
+          "donostia",
+          "cantabria"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-02-03T00:00:00+00:00",
+          "end_date": "2027-02-10T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=110"
     },
     {
-      "route": "Kassel -> Kassel",
-      "trip_type": "round-trip",
+      "route": "Karlsruhe -> Graz",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 110,
+        "name": "Karlsruhe",
+        "address": "Nobelstr. 16/16a",
+        "zip": "76275",
+        "city": "Ettlingen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.9969877,
+        "longitude": 8.3472351,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
+        "search_tags": [
+          "baden",
+          "baden-württemberg",
+          "upper rhine",
+          "oberrhein"
+        ]
+      },
+      "dropoff": {
+        "id": 37,
+        "name": "Graz",
+        "address": "Maggstraße 19, 8042 Graz",
+        "zip": "8042",
+        "city": "Graz",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 47.071,
+        "longitude": 15.404,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/QHEWicmuBDJZp7EP7",
+        "search_tags": [
+          "grz",
+          "styria",
+          "steiermark"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-24T00:00:00+00:00",
+          "end_date": "2026-12-31T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=110"
+    },
+    {
+      "route": "Karlsruhe -> Linz",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 110,
+        "name": "Karlsruhe",
+        "address": "Nobelstr. 16/16a",
+        "zip": "76275",
+        "city": "Ettlingen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.9969877,
+        "longitude": 8.3472351,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
+        "search_tags": [
+          "baden",
+          "baden-württemberg",
+          "upper rhine",
+          "oberrhein"
+        ]
+      },
+      "dropoff": {
+        "id": 116,
+        "name": "Linz",
+        "address": "Gewerbestrasse 1",
+        "zip": "4063",
+        "city": "Hörsching",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 48.3040107,
+        "longitude": 14.3189008,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/R4FcvzkD6MQdTg636",
+        "search_tags": [
+          "lnz",
+          "upper austria",
+          "oberösterreich"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-02-03T00:00:00+00:00",
+          "end_date": "2027-02-10T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=110"
+    },
+    {
+      "route": "Karlsruhe -> Geneva-Pays de Gex (France)",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 110,
+        "name": "Karlsruhe",
+        "address": "Nobelstr. 16/16a",
+        "zip": "76275",
+        "city": "Ettlingen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.9969877,
+        "longitude": 8.3472351,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
+        "search_tags": [
+          "baden",
+          "baden-württemberg",
+          "upper rhine",
+          "oberrhein"
+        ]
+      },
+      "dropoff": {
+        "id": 29,
+        "name": "Geneva-Pays de Gex (France)",
+        "address": "133 Chemin de Baritella, 01630\t Saint-Jean-de-Gonville",
+        "zip": "01630",
+        "city": "Saint-Jean-de-Gonville",
+        "country_code": "FR",
+        "country": "France",
+        "latitude": 46.204,
+        "longitude": 5.961,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/q5wSAH7MrWBLNGeZ9",
+        "search_tags": [
+          "gva",
+          "pays de gex",
+          "haute-savoie",
+          "french alps",
+          "suisse romande",
+          "chamonix",
+          "grenoble"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-02T00:00:00+00:00",
+          "end_date": "2027-01-09T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=110"
+    },
+    {
+      "route": "Karlsruhe -> Valencia",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 110,
+        "name": "Karlsruhe",
+        "address": "Nobelstr. 16/16a",
+        "zip": "76275",
+        "city": "Ettlingen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.9969877,
+        "longitude": 8.3472351,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
+        "search_tags": [
+          "baden",
+          "baden-württemberg",
+          "upper rhine",
+          "oberrhein"
+        ]
+      },
+      "dropoff": {
+        "id": 38,
+        "name": "Valencia",
+        "address": "C. N-2, Parcela 16, 46220 Picassent, Valencia",
+        "zip": "46220",
+        "city": "Picassent",
+        "country_code": "ES",
+        "country": "Spain",
+        "latitude": 39.458,
+        "longitude": -0.397,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/qUkBeJLq1wBiKWdQ9",
+        "search_tags": [
+          "vlc",
+          "valencian community",
+          "comunidad valenciana",
+          "comunitad valenciana",
+          "aeropuerto valencia",
+          "aeroport valencia",
+          "valencia airport",
+          "manises",
+          "calpe",
+          "moraira",
+          "denia",
+          "alicante",
+          "alacant",
+          "benidorm",
+          "castellon",
+          "peñiscola",
+          "costa blanca"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-22T00:00:00+00:00",
+          "end_date": "2027-01-29T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=110"
+    },
+    {
+      "route": "Karlsruhe -> Mainz",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 110,
+        "name": "Karlsruhe",
+        "address": "Nobelstr. 16/16a",
+        "zip": "76275",
+        "city": "Ettlingen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.9969877,
+        "longitude": 8.3472351,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/cGpcEpyTtCSaUNoA9",
+        "search_tags": [
+          "baden",
+          "baden-württemberg",
+          "upper rhine",
+          "oberrhein"
+        ]
+      },
+      "dropoff": {
+        "id": 54,
+        "name": "Mainz",
+        "address": "Hochheimer Str. 89, 55246 Wiesbaden",
+        "zip": "55246",
+        "city": "Mainz",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 50.0082113,
+        "longitude": 8.301233,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/q1dNZvpBxFdFHkDL6",
+        "search_tags": [
+          "rhineland-palatinate",
+          "rheinland-pfalz",
+          "rhine",
+          "rhein"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-20T00:00:00+00:00",
+          "end_date": "2027-01-27T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=110"
+    },
+    {
+      "route": "Kassel -> Cologne-Dusseldorf",
+      "trip_type": "one-way",
       "pickup": {
         "id": 92,
         "name": "Kassel",
@@ -20550,6 +20563,40 @@
         ]
       },
       "dropoff": {
+        "id": 4,
+        "name": "Cologne-Dusseldorf",
+        "address": "Norfer Straße 6, 41539 Dormagen",
+        "zip": "41539",
+        "city": "Dormagen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 51.1085536,
+        "longitude": 6.824684,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/H6R8x54k9NXAN4Ag8",
+        "search_tags": [
+          "cgn",
+          "dus",
+          "north rhine-westphalia",
+          "nordrhein-westfalen",
+          "nrw",
+          "rhineland",
+          "rheinland"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-13T00:00:00+00:00",
+          "end_date": "2027-01-20T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=92"
+    },
+    {
+      "route": "Kassel -> Linz",
+      "trip_type": "one-way",
+      "pickup": {
         "id": 92,
         "name": "Kassel",
         "address": "Industriestraße 23",
@@ -20569,8 +20616,260 @@
           "nordhessen"
         ]
       },
-      "available": false,
-      "available_timeframes": [],
+      "dropoff": {
+        "id": 116,
+        "name": "Linz",
+        "address": "Gewerbestrasse 1",
+        "zip": "4063",
+        "city": "Hörsching",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 48.3040107,
+        "longitude": 14.3189008,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/R4FcvzkD6MQdTg636",
+        "search_tags": [
+          "lnz",
+          "upper austria",
+          "oberösterreich"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-09T00:00:00+00:00",
+          "end_date": "2027-01-16T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=92"
+    },
+    {
+      "route": "Kassel -> Vienna South",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 92,
+        "name": "Kassel",
+        "address": "Industriestraße 23",
+        "zip": "34260",
+        "city": "Kaufungen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 51.2967618,
+        "longitude": 9.543779,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/CQyfC9vyK6awKpt98",
+        "search_tags": [
+          "ks",
+          "hesse",
+          "hessen",
+          "northern hesse",
+          "nordhessen"
+        ]
+      },
+      "dropoff": {
+        "id": 45,
+        "name": "Vienna South",
+        "address": "Siebenhirtenstraße 22-26",
+        "zip": "1230",
+        "city": "Vienna",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 48.148,
+        "longitude": 16.352,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/c5mM4mAx6xuzB1Fw6",
+        "search_tags": [
+          "vie",
+          "lower austria",
+          "niederösterreich"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-16T00:00:00+00:00",
+          "end_date": "2027-01-23T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-20T00:00:00+00:00",
+          "end_date": "2027-01-27T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=92"
+    },
+    {
+      "route": "Kassel -> Valencia",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 92,
+        "name": "Kassel",
+        "address": "Industriestraße 23",
+        "zip": "34260",
+        "city": "Kaufungen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 51.2967618,
+        "longitude": 9.543779,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/CQyfC9vyK6awKpt98",
+        "search_tags": [
+          "ks",
+          "hesse",
+          "hessen",
+          "northern hesse",
+          "nordhessen"
+        ]
+      },
+      "dropoff": {
+        "id": 38,
+        "name": "Valencia",
+        "address": "C. N-2, Parcela 16, 46220 Picassent, Valencia",
+        "zip": "46220",
+        "city": "Picassent",
+        "country_code": "ES",
+        "country": "Spain",
+        "latitude": 39.458,
+        "longitude": -0.397,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/qUkBeJLq1wBiKWdQ9",
+        "search_tags": [
+          "vlc",
+          "valencian community",
+          "comunidad valenciana",
+          "comunitad valenciana",
+          "aeropuerto valencia",
+          "aeroport valencia",
+          "valencia airport",
+          "manises",
+          "calpe",
+          "moraira",
+          "denia",
+          "alicante",
+          "alacant",
+          "benidorm",
+          "castellon",
+          "peñiscola",
+          "costa blanca"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-14T00:00:00+00:00",
+          "end_date": "2027-01-21T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=92"
+    },
+    {
+      "route": "Kassel -> Bordeaux",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 92,
+        "name": "Kassel",
+        "address": "Industriestraße 23",
+        "zip": "34260",
+        "city": "Kaufungen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 51.2967618,
+        "longitude": 9.543779,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/CQyfC9vyK6awKpt98",
+        "search_tags": [
+          "ks",
+          "hesse",
+          "hessen",
+          "northern hesse",
+          "nordhessen"
+        ]
+      },
+      "dropoff": {
+        "id": 13,
+        "name": "Bordeaux",
+        "address": "138 Avenue de l‘Argonne, 33700\t Mérignac",
+        "zip": "33700",
+        "city": "Mérignac",
+        "country_code": "FR",
+        "country": "France",
+        "latitude": 44.821,
+        "longitude": -0.693,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/D96CqVMMbZruwdSL8",
+        "search_tags": [
+          "bod",
+          "aquitaine",
+          "nouvelle-aquitaine",
+          "gironde",
+          "sud-ouest",
+          "landes",
+          "bayonne",
+          "biarritz",
+          "merignac",
+          "la rochelle"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-27T00:00:00+00:00",
+          "end_date": "2027-02-03T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-29T00:00:00+00:00",
+          "end_date": "2027-02-05T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=92"
+    },
+    {
+      "route": "Kassel -> Vienna",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 92,
+        "name": "Kassel",
+        "address": "Industriestraße 23",
+        "zip": "34260",
+        "city": "Kaufungen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 51.2967618,
+        "longitude": 9.543779,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/CQyfC9vyK6awKpt98",
+        "search_tags": [
+          "ks",
+          "hesse",
+          "hessen",
+          "northern hesse",
+          "nordhessen"
+        ]
+      },
+      "dropoff": {
+        "id": 36,
+        "name": "Vienna",
+        "address": "Lichtblaustr. 13, 1220 Vienna",
+        "zip": "1220",
+        "city": "Vienna",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 48.267,
+        "longitude": 16.464,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/UpxKcKtezCYLBJgD7",
+        "search_tags": [
+          "vie",
+          "lower austria",
+          "niederösterreich"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-21T00:00:00+00:00",
+          "end_date": "2027-01-28T00:00:00+00:00"
+        }
+      ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=92"
     },
     {
@@ -20814,6 +21113,10 @@
       },
       "available": true,
       "available_timeframes": [
+        {
+          "start_date": "2027-01-20T00:00:00+00:00",
+          "end_date": "2027-01-27T00:00:00+00:00"
+        },
         {
           "start_date": "2027-02-05T00:00:00+00:00",
           "end_date": "2027-02-12T00:00:00+00:00"
@@ -21139,54 +21442,6 @@
         {
           "start_date": "2026-12-21T00:00:00+00:00",
           "end_date": "2026-12-28T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=8"
-    },
-    {
-      "route": "Leipzig -> Graz",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 8,
-        "name": "Leipzig",
-        "address": "Riesaer Straße 100",
-        "zip": "04319",
-        "city": "Leipzig",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 51.3454699,
-        "longitude": 12.4657645,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/ijrLMYs6iyGhpSS6A",
-        "search_tags": [
-          "lej",
-          "saxony",
-          "sachsen"
-        ]
-      },
-      "dropoff": {
-        "id": 37,
-        "name": "Graz",
-        "address": "Maggstraße 19, 8042 Graz",
-        "zip": "8042",
-        "city": "Graz",
-        "country_code": "AT",
-        "country": "Austria",
-        "latitude": 47.071,
-        "longitude": 15.404,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/QHEWicmuBDJZp7EP7",
-        "search_tags": [
-          "grz",
-          "styria",
-          "steiermark"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-14T00:00:00+00:00",
-          "end_date": "2027-01-21T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=8"
@@ -21541,10 +21796,6 @@
         {
           "start_date": "2026-12-28T00:00:00+00:00",
           "end_date": "2027-01-04T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-20T00:00:00+00:00",
-          "end_date": "2027-01-27T00:00:00+00:00"
         },
         {
           "start_date": "2027-01-21T00:00:00+00:00",
@@ -22167,62 +22418,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=116"
     },
     {
-      "route": "Linz -> Cologne-Dusseldorf",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 116,
-        "name": "Linz",
-        "address": "Gewerbestrasse 1",
-        "zip": "4063",
-        "city": "Hörsching",
-        "country_code": "AT",
-        "country": "Austria",
-        "latitude": 48.3040107,
-        "longitude": 14.3189008,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/R4FcvzkD6MQdTg636",
-        "search_tags": [
-          "lnz",
-          "upper austria",
-          "oberösterreich"
-        ]
-      },
-      "dropoff": {
-        "id": 4,
-        "name": "Cologne-Dusseldorf",
-        "address": "Norfer Straße 6, 41539 Dormagen",
-        "zip": "41539",
-        "city": "Dormagen",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 51.1085536,
-        "longitude": 6.824684,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/H6R8x54k9NXAN4Ag8",
-        "search_tags": [
-          "cgn",
-          "dus",
-          "north rhine-westphalia",
-          "nordrhein-westfalen",
-          "nrw",
-          "rhineland",
-          "rheinland"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-11T00:00:00+00:00",
-          "end_date": "2027-01-18T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=116"
-    },
-    {
       "route": "Linz -> Nuremberg",
       "trip_type": "one-way",
       "pickup": {
@@ -22482,6 +22677,58 @@
         {
           "start_date": "2026-12-21T00:00:00+00:00",
           "end_date": "2026-12-28T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=116"
+    },
+    {
+      "route": "Linz -> Cologne-Dusseldorf",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 116,
+        "name": "Linz",
+        "address": "Gewerbestrasse 1",
+        "zip": "4063",
+        "city": "Hörsching",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 48.3040107,
+        "longitude": 14.3189008,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/R4FcvzkD6MQdTg636",
+        "search_tags": [
+          "lnz",
+          "upper austria",
+          "oberösterreich"
+        ]
+      },
+      "dropoff": {
+        "id": 4,
+        "name": "Cologne-Dusseldorf",
+        "address": "Norfer Straße 6, 41539 Dormagen",
+        "zip": "41539",
+        "city": "Dormagen",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 51.1085536,
+        "longitude": 6.824684,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/H6R8x54k9NXAN4Ag8",
+        "search_tags": [
+          "cgn",
+          "dus",
+          "north rhine-westphalia",
+          "nordrhein-westfalen",
+          "nrw",
+          "rhineland",
+          "rheinland"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-11T00:00:00+00:00",
+          "end_date": "2027-01-18T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=116"
@@ -22967,8 +23214,8 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=100"
     },
     {
-      "route": "London -> Bristol",
-      "trip_type": "one-way",
+      "route": "London -> London",
+      "trip_type": "round-trip",
       "pickup": {
         "id": 63,
         "name": "London",
@@ -22998,38 +23245,35 @@
         ]
       },
       "dropoff": {
-        "id": 98,
-        "name": "Bristol",
-        "address": "Park Farm, West Ln, Winford",
-        "zip": "BS409UD",
-        "city": "Felton, Bristol",
+        "id": 63,
+        "name": "London",
+        "address": "Dick Turpin Way, Feltham",
+        "zip": "TW14 0PS",
+        "city": "London South",
         "country_code": "GB",
         "country": "United Kingdom",
-        "latitude": 51.3861597,
-        "longitude": -2.6956411,
+        "latitude": 51.466649,
+        "longitude": -0.4202134,
         "timezone": "Europe/London",
-        "google_maps": "https://maps.app.goo.gl/gweyB4MiQTeUE4Lh7",
+        "google_maps": "https://goo.gl/maps/KBvjXivagzHV4nXM6",
         "search_tags": [
-          "brs",
+          "lhr",
+          "lgw",
+          "stn",
           "england",
-          "south west",
-          "west country",
-          "bath",
-          "cornwall",
-          "devon",
-          "glastonbury",
-          "somerset",
-          "cotswold",
-          "cardiff"
+          "south east",
+          "heathrow",
+          "surrey",
+          "kent",
+          "greater london",
+          "dover",
+          "norfolk",
+          "oxford",
+          "cambridge"
         ]
       },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-22T00:00:00+00:00",
-          "end_date": "2026-12-29T00:00:00+00:00"
-        }
-      ],
+      "available": false,
+      "available_timeframes": [],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=63"
     },
     {
@@ -24941,10 +25185,6 @@
           "end_date": "2027-01-22T00:00:00+00:00"
         },
         {
-          "start_date": "2027-01-16T00:00:00+00:00",
-          "end_date": "2027-01-23T00:00:00+00:00"
-        },
-        {
           "start_date": "2027-02-01T00:00:00+00:00",
           "end_date": "2027-02-08T00:00:00+00:00"
         }
@@ -25249,8 +25489,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
+          "start_date": "2026-12-28T00:00:00+00:00",
+          "end_date": "2027-01-04T00:00:00+00:00"
         },
         {
           "start_date": "2027-01-27T00:00:00+00:00",
@@ -25355,54 +25595,6 @@
         {
           "start_date": "2027-01-11T00:00:00+00:00",
           "end_date": "2027-01-18T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=60"
-    },
-    {
-      "route": "Malmo -> Berlin-Schönefeld",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 60,
-        "name": "Malmo",
-        "address": "Havrevägen 6, 24543 Staffanstorp",
-        "zip": "245 43 Staffanstorp",
-        "city": "Malmo",
-        "country_code": "SE",
-        "country": "Sweden",
-        "latitude": 55.563,
-        "longitude": 13.056,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/Rd46SNg6gkwsn3MM9",
-        "search_tags": [
-          "mmx",
-          "skåne",
-          "scania"
-        ]
-      },
-      "dropoff": {
-        "id": 51,
-        "name": "Berlin-Schönefeld",
-        "address": "Am Pechpfuhl 4",
-        "zip": "12529",
-        "city": "Berlin",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 52.3680875,
-        "longitude": 13.5614071,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/hqFQuRqvTDUu3ZfJ6",
-        "search_tags": [
-          "ber",
-          "schönefeld",
-          "brandenburg"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-22T00:00:00+00:00",
-          "end_date": "2026-12-29T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=60"
@@ -25676,62 +25868,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
     },
     {
-      "route": "Marburg -> Lille",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 22,
-        "name": "Marburg",
-        "address": "Afföllerstraße 90B",
-        "zip": "35039",
-        "city": "Marburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.8299781,
-        "longitude": 8.7707884,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
-        "search_tags": []
-      },
-      "dropoff": {
-        "id": 87,
-        "name": "Lille",
-        "address": "18 Rue du Luyot",
-        "zip": "59113",
-        "city": "Seclin",
-        "country_code": "FR",
-        "country": "France",
-        "latitude": 50.5614687,
-        "longitude": 3.040016,
-        "timezone": "Europe/Paris",
-        "google_maps": "https://maps.app.goo.gl/6p1pq321vjinVSQHA",
-        "search_tags": [
-          "lil",
-          "hauts-de-france",
-          "nord",
-          "flanders",
-          "flandre",
-          "belgique",
-          "dunkerque",
-          "tourcoing",
-          "calais",
-          "bruges",
-          "wallonie"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-12T00:00:00+00:00",
-          "end_date": "2027-01-19T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-15T00:00:00+00:00",
-          "end_date": "2027-01-22T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
-    },
-    {
       "route": "Marburg -> Vienna",
       "trip_type": "one-way",
       "pickup": {
@@ -25948,54 +26084,6 @@
         {
           "start_date": "2027-02-03T00:00:00+00:00",
           "end_date": "2027-02-10T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
-    },
-    {
-      "route": "Marburg -> Geneva-Pays de Gex (France)",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 22,
-        "name": "Marburg",
-        "address": "Afföllerstraße 90B",
-        "zip": "35039",
-        "city": "Marburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.8299781,
-        "longitude": 8.7707884,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
-        "search_tags": []
-      },
-      "dropoff": {
-        "id": 29,
-        "name": "Geneva-Pays de Gex (France)",
-        "address": "133 Chemin de Baritella, 01630\t Saint-Jean-de-Gonville",
-        "zip": "01630",
-        "city": "Saint-Jean-de-Gonville",
-        "country_code": "FR",
-        "country": "France",
-        "latitude": 46.204,
-        "longitude": 5.961,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/q5wSAH7MrWBLNGeZ9",
-        "search_tags": [
-          "gva",
-          "pays de gex",
-          "haute-savoie",
-          "french alps",
-          "suisse romande",
-          "chamonix",
-          "grenoble"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
@@ -26555,54 +26643,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
     },
     {
-      "route": "Marburg -> Bologna",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 22,
-        "name": "Marburg",
-        "address": "Afföllerstraße 90B",
-        "zip": "35039",
-        "city": "Marburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.8299781,
-        "longitude": 8.7707884,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
-        "search_tags": []
-      },
-      "dropoff": {
-        "id": 57,
-        "name": "Bologna",
-        "address": "Via Giuseppe di Vittorio 19 Area produttiva via Lunga",
-        "zip": "40056",
-        "city": "Bologna",
-        "country_code": "IT",
-        "country": "Italy",
-        "latitude": 44.522,
-        "longitude": 11.343,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/71JBHhjyLd9Z5KG17",
-        "search_tags": [
-          "blq",
-          "emilia-romagna",
-          "modena",
-          "parma",
-          "ferrara",
-          "adriatic coast",
-          "riviera adriatica"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-21T00:00:00+00:00",
-          "end_date": "2026-12-28T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
-    },
-    {
       "route": "Marburg -> Berlin-Schönefeld",
       "trip_type": "one-way",
       "pickup": {
@@ -26719,8 +26759,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -26939,12 +26979,12 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-17T00:00:00+00:00",
-          "end_date": "2026-12-24T00:00:00+00:00"
-        },
-        {
           "start_date": "2026-12-23T00:00:00+00:00",
           "end_date": "2026-12-30T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-11T00:00:00+00:00",
+          "end_date": "2027-01-18T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
@@ -26997,10 +27037,6 @@
         {
           "start_date": "2027-02-03T00:00:00+00:00",
           "end_date": "2027-02-10T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-03-04T00:00:00+00:00",
-          "end_date": "2027-03-11T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
@@ -27146,6 +27182,58 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
     },
     {
+      "route": "Marburg -> Lille",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 22,
+        "name": "Marburg",
+        "address": "Afföllerstraße 90B",
+        "zip": "35039",
+        "city": "Marburg",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 50.8299781,
+        "longitude": 8.7707884,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
+        "search_tags": []
+      },
+      "dropoff": {
+        "id": 87,
+        "name": "Lille",
+        "address": "18 Rue du Luyot",
+        "zip": "59113",
+        "city": "Seclin",
+        "country_code": "FR",
+        "country": "France",
+        "latitude": 50.5614687,
+        "longitude": 3.040016,
+        "timezone": "Europe/Paris",
+        "google_maps": "https://maps.app.goo.gl/6p1pq321vjinVSQHA",
+        "search_tags": [
+          "lil",
+          "hauts-de-france",
+          "nord",
+          "flanders",
+          "flandre",
+          "belgique",
+          "dunkerque",
+          "tourcoing",
+          "calais",
+          "bruges",
+          "wallonie"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-04T00:00:00+00:00",
+          "end_date": "2027-01-11T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=22"
+    },
+    {
       "route": "Marburg Workshop -> Marburg Workshop",
       "trip_type": "round-trip",
       "pickup": {
@@ -27280,10 +27368,6 @@
         {
           "start_date": "2027-01-14T00:00:00+00:00",
           "end_date": "2027-01-21T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-15T00:00:00+00:00",
-          "end_date": "2027-01-22T00:00:00+00:00"
         },
         {
           "start_date": "2027-01-18T00:00:00+00:00",
@@ -27933,64 +28017,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=34"
     },
     {
-      "route": "Milan -> Augsburg",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 34,
-        "name": "Milan",
-        "address": "Via Salvo D'Acquisto, 28. Castellanza, 21053 Milan",
-        "zip": "21053",
-        "city": "Milan",
-        "country_code": "IT",
-        "country": "Italy",
-        "latitude": 45.6052383,
-        "longitude": 8.8869682,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/8JHphReBcy8Rdp9F8",
-        "search_tags": [
-          "mxp",
-          "lin",
-          "lombardy",
-          "lombardia",
-          "malpensa",
-          "linate",
-          "dolomiti",
-          "alpi",
-          "lake como",
-          "lago di como",
-          "lake garda",
-          "lago di garda"
-        ]
-      },
-      "dropoff": {
-        "id": 108,
-        "name": "Augsburg",
-        "address": "Dieselstraße 31",
-        "zip": "86368",
-        "city": "Gersthofen",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.4053594,
-        "longitude": 10.9131023,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/Y6pu2ZvrpCecBo7h8",
-        "search_tags": [
-          "bavaria",
-          "bayern",
-          "swabia",
-          "schwaben"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-07T00:00:00+00:00",
-          "end_date": "2027-01-14T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=34"
-    },
-    {
       "route": "Milan -> Berlin-Schönefeld",
       "trip_type": "one-way",
       "pickup": {
@@ -28335,68 +28361,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=1"
     },
     {
-      "route": "Munich -> Turin",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 1,
-        "name": "Munich",
-        "address": "Ingolstädterstr. 172",
-        "zip": "80939",
-        "city": "Munich",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.204,
-        "longitude": 11.586,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/L8kz8j4KnHcphZJZ6",
-        "search_tags": [
-          "muc",
-          "bavaria",
-          "bayern",
-          "oberbayern",
-          "upper bavaria"
-        ]
-      },
-      "dropoff": {
-        "id": 58,
-        "name": "Turin",
-        "address": "Via Giulio Natta, 6",
-        "zip": "10148 Torino",
-        "city": "Turin",
-        "country_code": "IT",
-        "country": "Italy",
-        "latitude": 45.112,
-        "longitude": 7.675,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/yuXKJaiHwK8HvG2Q8",
-        "search_tags": [
-          "trn",
-          "piedmont",
-          "piemonte",
-          "val d aosta",
-          "aosta valley",
-          "lake como",
-          "lago maggiore"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-21T00:00:00+00:00",
-          "end_date": "2026-12-28T00:00:00+00:00"
-        },
-        {
-          "start_date": "2026-12-22T00:00:00+00:00",
-          "end_date": "2026-12-29T00:00:00+00:00"
-        },
-        {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=1"
-    },
-    {
       "route": "Munich -> Innsbruck-Wiesing",
       "trip_type": "one-way",
       "pickup": {
@@ -28441,10 +28405,6 @@
       },
       "available": true,
       "available_timeframes": [
-        {
-          "start_date": "2027-01-08T00:00:00+00:00",
-          "end_date": "2027-01-15T00:00:00+00:00"
-        },
         {
           "start_date": "2027-01-22T00:00:00+00:00",
           "end_date": "2027-01-29T00:00:00+00:00"
@@ -28512,10 +28472,6 @@
       },
       "available": true,
       "available_timeframes": [
-        {
-          "start_date": "2026-12-17T00:00:00+00:00",
-          "end_date": "2026-12-24T00:00:00+00:00"
-        },
         {
           "start_date": "2026-12-24T00:00:00+00:00",
           "end_date": "2026-12-31T00:00:00+00:00"
@@ -28809,10 +28765,6 @@
           "end_date": "2026-12-30T00:00:00+00:00"
         },
         {
-          "start_date": "2027-01-23T00:00:00+00:00",
-          "end_date": "2027-01-30T00:00:00+00:00"
-        },
-        {
           "start_date": "2027-01-28T00:00:00+00:00",
           "end_date": "2027-02-04T00:00:00+00:00"
         }
@@ -28930,6 +28882,64 @@
         {
           "start_date": "2027-02-06T00:00:00+00:00",
           "end_date": "2027-02-13T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=1"
+    },
+    {
+      "route": "Munich -> Turin",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 1,
+        "name": "Munich",
+        "address": "Ingolstädterstr. 172",
+        "zip": "80939",
+        "city": "Munich",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.204,
+        "longitude": 11.586,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/L8kz8j4KnHcphZJZ6",
+        "search_tags": [
+          "muc",
+          "bavaria",
+          "bayern",
+          "oberbayern",
+          "upper bavaria"
+        ]
+      },
+      "dropoff": {
+        "id": 58,
+        "name": "Turin",
+        "address": "Via Giulio Natta, 6",
+        "zip": "10148 Torino",
+        "city": "Turin",
+        "country_code": "IT",
+        "country": "Italy",
+        "latitude": 45.112,
+        "longitude": 7.675,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/yuXKJaiHwK8HvG2Q8",
+        "search_tags": [
+          "trn",
+          "piedmont",
+          "piemonte",
+          "val d aosta",
+          "aosta valley",
+          "lake como",
+          "lago maggiore"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2026-12-21T00:00:00+00:00",
+          "end_date": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "start_date": "2026-12-22T00:00:00+00:00",
+          "end_date": "2026-12-29T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=1"
@@ -29207,10 +29217,6 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
-        },
-        {
           "start_date": "2027-01-21T00:00:00+00:00",
           "end_date": "2027-01-28T00:00:00+00:00"
         },
@@ -29355,8 +29361,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -30788,8 +30794,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-22T00:00:00+00:00",
-          "end_date": "2026-12-29T00:00:00+00:00"
+          "start_date": "2026-12-31T00:00:00+00:00",
+          "end_date": "2027-01-07T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=11"
@@ -31160,10 +31166,6 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
-        },
-        {
           "start_date": "2027-01-15T00:00:00+00:00",
           "end_date": "2027-01-22T00:00:00+00:00"
         },
@@ -31231,65 +31233,6 @@
         {
           "start_date": "2027-02-04T00:00:00+00:00",
           "end_date": "2027-02-11T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=12"
-    },
-    {
-      "route": "Paris South (Orly) -> Marburg",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 12,
-        "name": "Paris South (Orly)",
-        "address": "33 route de Versailles,  91160\t Champlan",
-        "zip": "91160",
-        "city": "Champlan",
-        "country_code": "FR",
-        "country": "France",
-        "latitude": 48.801,
-        "longitude": 2.456,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/CbFDBKxV4U84hk1Q8",
-        "search_tags": [
-          "ory",
-          "île-de-france",
-          "ile-de-france",
-          "aéroport",
-          "essonne",
-          "val de marne",
-          "disneyland",
-          "boulogne",
-          "massy",
-          "issy",
-          "vitry",
-          "idf",
-          "creteil",
-          "melun"
-        ]
-      },
-      "dropoff": {
-        "id": 22,
-        "name": "Marburg",
-        "address": "Afföllerstraße 90B",
-        "zip": "35039",
-        "city": "Marburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.8299781,
-        "longitude": 8.7707884,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
-        "search_tags": []
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-26T00:00:00+00:00",
-          "end_date": "2027-02-02T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=12"
@@ -31548,6 +31491,61 @@
         {
           "start_date": "2027-01-29T00:00:00+00:00",
           "end_date": "2027-02-05T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=12"
+    },
+    {
+      "route": "Paris South (Orly) -> Marburg",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 12,
+        "name": "Paris South (Orly)",
+        "address": "33 route de Versailles,  91160\t Champlan",
+        "zip": "91160",
+        "city": "Champlan",
+        "country_code": "FR",
+        "country": "France",
+        "latitude": 48.801,
+        "longitude": 2.456,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/CbFDBKxV4U84hk1Q8",
+        "search_tags": [
+          "ory",
+          "île-de-france",
+          "ile-de-france",
+          "aéroport",
+          "essonne",
+          "val de marne",
+          "disneyland",
+          "boulogne",
+          "massy",
+          "issy",
+          "vitry",
+          "idf",
+          "creteil",
+          "melun"
+        ]
+      },
+      "dropoff": {
+        "id": 22,
+        "name": "Marburg",
+        "address": "Afföllerstraße 90B",
+        "zip": "35039",
+        "city": "Marburg",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 50.8299781,
+        "longitude": 8.7707884,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://goo.gl/maps/pJg1Lwgv1TSsDVYy5",
+        "search_tags": []
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-26T00:00:00+00:00",
+          "end_date": "2027-02-02T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=12"
@@ -32582,60 +32580,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=89"
     },
     {
-      "route": "Regensburg -> Würzburg",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 89,
-        "name": "Regensburg",
-        "address": "Berliner Straße 16",
-        "zip": "93073",
-        "city": "Neutraubling",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 49.0138054,
-        "longitude": 12.1017574,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/y3iuH3GdM3q5inJx8",
-        "search_tags": [
-          "bavaria",
-          "bayern",
-          "upper palatinate",
-          "oberpfalz",
-          "danube",
-          "donau"
-        ]
-      },
-      "dropoff": {
-        "id": 115,
-        "name": "Würzburg",
-        "address": "Delpstraße 8",
-        "zip": "97084",
-        "city": "Würzburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 49.7968017,
-        "longitude": 9.965019,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/bogCq63YRbqBTktHA",
-        "search_tags": [
-          "franconia",
-          "franken",
-          "lower franconia",
-          "unterfranken",
-          "bavaria",
-          "bayern"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=89"
-    },
-    {
       "route": "Regensburg -> Munich",
       "trip_type": "one-way",
       "pickup": {
@@ -32747,8 +32691,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -32813,8 +32757,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -32869,8 +32813,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -32924,8 +32868,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -32980,8 +32924,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -33040,8 +32984,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -33112,8 +33056,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -33166,8 +33110,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -33222,8 +33166,8 @@
       "pickup": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -34172,10 +34116,6 @@
       },
       "available": true,
       "available_timeframes": [
-        {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
-        },
         {
           "start_date": "2027-01-09T00:00:00+00:00",
           "end_date": "2027-01-16T00:00:00+00:00"
@@ -35501,8 +35441,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-19T00:00:00+00:00",
-          "end_date": "2026-12-26T00:00:00+00:00"
+          "start_date": "2026-12-23T00:00:00+00:00",
+          "end_date": "2026-12-30T00:00:00+00:00"
         },
         {
           "start_date": "2027-01-12T00:00:00+00:00",
@@ -35742,8 +35682,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -36286,20 +36226,12 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
-        },
-        {
           "start_date": "2026-12-22T00:00:00+00:00",
           "end_date": "2026-12-29T00:00:00+00:00"
         },
         {
           "start_date": "2026-12-24T00:00:00+00:00",
           "end_date": "2026-12-31T00:00:00+00:00"
-        },
-        {
-          "start_date": "2026-12-28T00:00:00+00:00",
-          "end_date": "2027-01-04T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=5"
@@ -36478,61 +36410,6 @@
         {
           "start_date": "2027-01-21T00:00:00+00:00",
           "end_date": "2027-01-28T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=5"
-    },
-    {
-      "route": "Stuttgart -> Barcelona",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 5,
-        "name": "Stuttgart",
-        "address": "Ostheimer Weg 15, 70825 Korntal-Münchingen",
-        "zip": "70825",
-        "city": "Stuttgart",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.8292697,
-        "longitude": 9.1324477,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/sUAWdwzFcLxgrthq9",
-        "search_tags": [
-          "str",
-          "baden-württemberg",
-          "swabia",
-          "schwaben"
-        ]
-      },
-      "dropoff": {
-        "id": 17,
-        "name": "Barcelona",
-        "address": "Carrer d´Andorra 67, Local 2, 08840 Viladecans",
-        "zip": "08840",
-        "city": "Viladecans",
-        "country_code": "ES",
-        "country": "Spain",
-        "latitude": 41.3208053,
-        "longitude": 2.030007,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/L13cfYU8Hm327G4p6",
-        "search_tags": [
-          "bcn",
-          "el prat",
-          "catalonia",
-          "catalunya",
-          "cataluña",
-          "costa brava",
-          "costa dorada",
-          "costa daurada",
-          "tarragona"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-23T00:00:00+00:00",
-          "end_date": "2026-12-30T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=5"
@@ -36946,57 +36823,6 @@
         {
           "start_date": "2027-01-27T00:00:00+00:00",
           "end_date": "2027-02-03T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=5"
-    },
-    {
-      "route": "Stuttgart -> Innsbruck-Wiesing",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 5,
-        "name": "Stuttgart",
-        "address": "Ostheimer Weg 15, 70825 Korntal-Münchingen",
-        "zip": "70825",
-        "city": "Stuttgart",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.8292697,
-        "longitude": 9.1324477,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/sUAWdwzFcLxgrthq9",
-        "search_tags": [
-          "str",
-          "baden-württemberg",
-          "swabia",
-          "schwaben"
-        ]
-      },
-      "dropoff": {
-        "id": 46,
-        "name": "Innsbruck-Wiesing",
-        "address": "Tiergarten 603",
-        "zip": "6210",
-        "city": "Wiesing",
-        "country_code": "AT",
-        "country": "Austria",
-        "latitude": 47.3916345,
-        "longitude": 11.7821444,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/MLFLLVE4gbF8mxRbA",
-        "search_tags": [
-          "inn",
-          "tyrol",
-          "tirol",
-          "alps",
-          "alpen"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-21T00:00:00+00:00",
-          "end_date": "2027-01-28T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=5"
@@ -38220,10 +38046,6 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
-        },
-        {
           "start_date": "2026-12-28T00:00:00+00:00",
           "end_date": "2027-01-04T00:00:00+00:00"
         },
@@ -38693,62 +38515,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=58"
     },
     {
-      "route": "Ulm -> Innsbruck-Wiesing",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 112,
-        "name": "Ulm",
-        "address": "Zeppelinstraße 22",
-        "zip": "89231",
-        "city": "Neu-Ulm",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.3958347,
-        "longitude": 10.0167837,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/eAzX74G1L5VgNDrp8",
-        "search_tags": [
-          "baden-württemberg",
-          "swabia",
-          "schwaben",
-          "danube",
-          "donau"
-        ]
-      },
-      "dropoff": {
-        "id": 46,
-        "name": "Innsbruck-Wiesing",
-        "address": "Tiergarten 603",
-        "zip": "6210",
-        "city": "Wiesing",
-        "country_code": "AT",
-        "country": "Austria",
-        "latitude": 47.3916345,
-        "longitude": 11.7821444,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/MLFLLVE4gbF8mxRbA",
-        "search_tags": [
-          "inn",
-          "tyrol",
-          "tirol",
-          "alps",
-          "alpen"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-09T00:00:00+00:00",
-          "end_date": "2027-01-16T00:00:00+00:00"
-        },
-        {
-          "start_date": "2027-01-22T00:00:00+00:00",
-          "end_date": "2027-01-29T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=112"
-    },
-    {
       "route": "Ulm -> Toulouse",
       "trip_type": "one-way",
       "pickup": {
@@ -38845,6 +38611,58 @@
           "grz",
           "styria",
           "steiermark"
+        ]
+      },
+      "available": true,
+      "available_timeframes": [
+        {
+          "start_date": "2027-01-22T00:00:00+00:00",
+          "end_date": "2027-01-29T00:00:00+00:00"
+        }
+      ],
+      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=112"
+    },
+    {
+      "route": "Ulm -> Innsbruck-Wiesing",
+      "trip_type": "one-way",
+      "pickup": {
+        "id": 112,
+        "name": "Ulm",
+        "address": "Zeppelinstraße 22",
+        "zip": "89231",
+        "city": "Neu-Ulm",
+        "country_code": "DE",
+        "country": "Germany",
+        "latitude": 48.3958347,
+        "longitude": 10.0167837,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/eAzX74G1L5VgNDrp8",
+        "search_tags": [
+          "baden-württemberg",
+          "swabia",
+          "schwaben",
+          "danube",
+          "donau"
+        ]
+      },
+      "dropoff": {
+        "id": 46,
+        "name": "Innsbruck-Wiesing",
+        "address": "Tiergarten 603",
+        "zip": "6210",
+        "city": "Wiesing",
+        "country_code": "AT",
+        "country": "Austria",
+        "latitude": 47.3916345,
+        "longitude": 11.7821444,
+        "timezone": "Europe/Berlin",
+        "google_maps": "https://maps.app.goo.gl/MLFLLVE4gbF8mxRbA",
+        "search_tags": [
+          "inn",
+          "tyrol",
+          "tirol",
+          "alps",
+          "alpen"
         ]
       },
       "available": true,
@@ -38957,58 +38775,6 @@
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=112"
     },
     {
-      "route": "Ulm -> Frankfurt",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 112,
-        "name": "Ulm",
-        "address": "Zeppelinstraße 22",
-        "zip": "89231",
-        "city": "Neu-Ulm",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.3958347,
-        "longitude": 10.0167837,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/eAzX74G1L5VgNDrp8",
-        "search_tags": [
-          "baden-württemberg",
-          "swabia",
-          "schwaben",
-          "danube",
-          "donau"
-        ]
-      },
-      "dropoff": {
-        "id": 2,
-        "name": "Frankfurt",
-        "address": "Ferdinand-Porsche Straße 9",
-        "zip": "60386",
-        "city": "Frankfurt",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 50.129,
-        "longitude": 8.747,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://goo.gl/maps/6gGkoPUYhauZwRDR9",
-        "search_tags": [
-          "fra",
-          "hesse",
-          "hessen",
-          "rhein-main",
-          "rhine-main"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2027-01-26T00:00:00+00:00",
-          "end_date": "2027-02-02T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=112"
-    },
-    {
       "route": "Ulm -> Kiel",
       "trip_type": "one-way",
       "pickup": {
@@ -39060,59 +38826,6 @@
         {
           "start_date": "2027-01-15T00:00:00+00:00",
           "end_date": "2027-01-22T00:00:00+00:00"
-        }
-      ],
-      "booking_link": "https://booking.roadsurfer.com/en/rally/?station=112"
-    },
-    {
-      "route": "Ulm -> Würzburg",
-      "trip_type": "one-way",
-      "pickup": {
-        "id": 112,
-        "name": "Ulm",
-        "address": "Zeppelinstraße 22",
-        "zip": "89231",
-        "city": "Neu-Ulm",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 48.3958347,
-        "longitude": 10.0167837,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/eAzX74G1L5VgNDrp8",
-        "search_tags": [
-          "baden-württemberg",
-          "swabia",
-          "schwaben",
-          "danube",
-          "donau"
-        ]
-      },
-      "dropoff": {
-        "id": 115,
-        "name": "Würzburg",
-        "address": "Delpstraße 8",
-        "zip": "97084",
-        "city": "Würzburg",
-        "country_code": "DE",
-        "country": "Germany",
-        "latitude": 49.7968017,
-        "longitude": 9.965019,
-        "timezone": "Europe/Berlin",
-        "google_maps": "https://maps.app.goo.gl/bogCq63YRbqBTktHA",
-        "search_tags": [
-          "franconia",
-          "franken",
-          "lower franconia",
-          "unterfranken",
-          "bavaria",
-          "bayern"
-        ]
-      },
-      "available": true,
-      "available_timeframes": [
-        {
-          "start_date": "2026-12-29T00:00:00+00:00",
-          "end_date": "2027-01-05T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=112"
@@ -39959,10 +39672,6 @@
       },
       "available": true,
       "available_timeframes": [
-        {
-          "start_date": "2026-12-16T00:00:00+00:00",
-          "end_date": "2026-12-23T00:00:00+00:00"
-        },
         {
           "start_date": "2026-12-28T00:00:00+00:00",
           "end_date": "2027-01-04T00:00:00+00:00"
@@ -40946,8 +40655,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -41381,6 +41090,10 @@
         {
           "start_date": "2027-01-18T00:00:00+00:00",
           "end_date": "2027-01-25T00:00:00+00:00"
+        },
+        {
+          "start_date": "2027-01-20T00:00:00+00:00",
+          "end_date": "2027-01-27T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=45"
@@ -42169,8 +41882,8 @@
       "dropoff": {
         "id": 35,
         "name": "Rome Fiumicino Airport",
-        "address": "Via Ugo Tiberio 372, 00148 ROME",
-        "zip": "00148",
+        "address": "via delle Arti 181, Fiumicino (RM)",
+        "zip": "00054",
         "city": "Rome",
         "country_code": "IT",
         "country": "Italy",
@@ -42246,8 +41959,8 @@
       "available": true,
       "available_timeframes": [
         {
-          "start_date": "2026-12-19T00:00:00+00:00",
-          "end_date": "2026-12-26T00:00:00+00:00"
+          "start_date": "2026-12-24T00:00:00+00:00",
+          "end_date": "2026-12-31T00:00:00+00:00"
         }
       ],
       "booking_link": "https://booking.roadsurfer.com/en/rally/?station=115"
