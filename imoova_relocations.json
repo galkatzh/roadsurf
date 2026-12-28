@@ -1,10 +1,10 @@
 {
   "source": "https://www.imoova.com/relocations",
-  "scraped_at": "2026-12-27T11:14:43+00:00",
+  "scraped_at": "2026-12-28T13:21:12+00:00",
   "status_filter": [
     "READY"
   ],
-  "deal_count": 123,
+  "deal_count": 137,
   "deals": [
     {
       "id": "132149",
@@ -105,7 +105,7 @@
       },
       "available_from": "2026-11-03",
       "available_to": "2027-01-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -637,7 +637,7 @@
       },
       "available_from": "2026-12-03",
       "available_to": "2026-12-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-28",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -679,76 +679,6 @@
       "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
-      "id": "132880",
-      "reference": "RLC132880",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Seattle to Portland",
-      "region": "US",
-      "region_slug": "usa",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "7",
-        "name": "Seattle",
-        "state": "US_WA",
-        "region": "US",
-        "region_slug": "usa",
-        "latitude": 47.6061389,
-        "longitude": -122.3328481
-      },
-      "dropoff": {
-        "id": "165",
-        "name": "Portland",
-        "state": "US_OR",
-        "region": "US",
-        "region_slug": "usa",
-        "latitude": 45.515232,
-        "longitude": -122.6783853
-      },
-      "available_from": "2026-12-03",
-      "available_to": "2027-01-30",
-      "earliest_departure": "2026-12-27",
-      "latest_departure": "2027-01-29",
-      "hire_unit_type": "NIGHT",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "USD"
-      },
-      "included_units": 5,
-      "minimum_hire_units": 1,
-      "extra_units_allowed": 0,
-      "extra_unit_rate": {
-        "amount": 249.0,
-        "currency": "USD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 99.0,
-        "currency": "USD"
-      },
-      "distance_allowed": 274,
-      "measurement": "IMPERIAL",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MOTOR_HOME",
-        "name": "Comfort Family Select",
-        "brand": "Thor",
-        "model": "Four Winds 28A",
-        "code": "Na Comfort Family Select",
-        "seatbelts": 7,
-        "sleeps": 7,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/324705/media-library3h1jls614d013kNheDn"
-      },
-      "supplier": "IC - USA",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/seattle-to-portland-RLC132880",
-      "region_link": "https://www.imoova.com/relocations/usa"
-    },
-    {
       "id": "132894",
       "reference": "RLC132894",
       "type": "RELOCATION",
@@ -777,7 +707,7 @@
       },
       "available_from": "2026-12-14",
       "available_to": "2027-01-10",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-09",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -847,7 +777,7 @@
       },
       "available_from": "2026-12-04",
       "available_to": "2027-01-01",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -917,7 +847,7 @@
       },
       "available_from": "2026-12-14",
       "available_to": "2026-12-30",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-29",
       "hire_unit_type": "NIGHT",
       "rate_per_unit": {
@@ -994,7 +924,7 @@
       },
       "available_from": "2026-12-14",
       "available_to": "2026-12-30",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-29",
       "hire_unit_type": "NIGHT",
       "rate_per_unit": {
@@ -1071,7 +1001,7 @@
       },
       "available_from": "2026-09-20",
       "available_to": "2027-01-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-26",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -1743,7 +1673,7 @@
       "route": "Gold Coast to Rockhampton",
       "region": "AU",
       "region_slug": "australia",
-      "vehicles_available": 4,
+      "vehicles_available": 3,
       "pickup": {
         "id": "67",
         "name": "Gold Coast",
@@ -1813,7 +1743,7 @@
       "route": "Elkhart to Bozeman",
       "region": "US",
       "region_slug": "usa",
-      "vehicles_available": 39,
+      "vehicles_available": 38,
       "pickup": {
         "id": "115",
         "name": "Elkhart",
@@ -2366,76 +2296,6 @@
       "region_link": "https://www.imoova.com/relocations/usa"
     },
     {
-      "id": "133264",
-      "reference": "RLC133264",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Sydney to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "69",
-        "name": "Sydney",
-        "state": "AU_NSW",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -33.8688197,
-        "longitude": 151.2092955
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2027-01-04",
-      "available_to": "2027-01-31",
-      "earliest_departure": "2027-01-04",
-      "latest_departure": "2027-01-29",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 1,
-      "extra_unit_rate": {
-        "amount": 100.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "SUV",
-        "name": "Medium SUV",
-        "brand": null,
-        "model": null,
-        "code": null,
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/349361/media-librarysd4lsra2s2rm3kEQE2K"
-      },
-      "supplier": "Avis (NSW/ACT)",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/sydney-to-melbourne-RLC133264",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
       "id": "133353",
       "reference": "RLC133353",
       "type": "RELOCATION",
@@ -2982,7 +2842,7 @@
       "route": "Halifax to Calgary",
       "region": "CA",
       "region_slug": "canada",
-      "vehicles_available": 5,
+      "vehicles_available": 4,
       "pickup": {
         "id": "2",
         "name": "Halifax",
@@ -3548,7 +3408,7 @@
       },
       "available_from": "2026-12-10",
       "available_to": "2027-01-01",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -3618,7 +3478,7 @@
       },
       "available_from": "2026-11-23",
       "available_to": "2026-12-30",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-28",
       "latest_departure": "2026-12-28",
       "hire_unit_type": "DAY",
       "rate_per_unit": {
@@ -3905,7 +3765,7 @@
       },
       "available_from": "2026-11-19",
       "available_to": "2027-01-06",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-05",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -4339,7 +4199,7 @@
       "route": "Montreal to Vancouver",
       "region": "CA",
       "region_slug": "canada",
-      "vehicles_available": 25,
+      "vehicles_available": 24,
       "pickup": {
         "id": "5",
         "name": "Montreal",
@@ -4640,6 +4500,76 @@
       "region_link": "https://www.imoova.com/relocations/canada"
     },
     {
+      "id": "133806",
+      "reference": "RLC133806",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Melbourne to Sydney",
+      "region": "AU",
+      "region_slug": "australia",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "66",
+        "name": "Melbourne",
+        "state": "AU_VIC",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -37.8136276,
+        "longitude": 144.9630576
+      },
+      "dropoff": {
+        "id": "69",
+        "name": "Sydney",
+        "state": "AU_NSW",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -33.8688197,
+        "longitude": 151.2092955
+      },
+      "available_from": "2026-12-25",
+      "available_to": "2026-12-31",
+      "earliest_departure": "2026-12-29",
+      "latest_departure": "2026-12-30",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "AUD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 329.0,
+        "currency": "AUD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 59.0,
+        "currency": "AUD"
+      },
+      "distance_allowed": 1100,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "BOX_TRUCK",
+        "name": "4.5T Truck",
+        "brand": null,
+        "model": null,
+        "code": null,
+        "seatbelts": 2,
+        "sleeps": null,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/346217/media-librarysgbgmk01jgindciDuFC"
+      },
+      "supplier": "Go With The Gecko",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/melbourne-to-sydney-RLC133806",
+      "region_link": "https://www.imoova.com/relocations/australia"
+    },
+    {
       "id": "133810",
       "reference": "RLC133810",
       "type": "RELOCATION",
@@ -4710,6 +4640,76 @@
       "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
+      "id": "133807",
+      "reference": "RLC133807",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Melbourne to Sydney",
+      "region": "AU",
+      "region_slug": "australia",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "66",
+        "name": "Melbourne",
+        "state": "AU_VIC",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -37.8136276,
+        "longitude": 144.9630576
+      },
+      "dropoff": {
+        "id": "69",
+        "name": "Sydney",
+        "state": "AU_NSW",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -33.8688197,
+        "longitude": 151.2092955
+      },
+      "available_from": "2026-12-22",
+      "available_to": "2026-12-29",
+      "earliest_departure": "2026-12-29",
+      "latest_departure": "2026-12-28",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "AUD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 329.0,
+        "currency": "AUD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 59.0,
+        "currency": "AUD"
+      },
+      "distance_allowed": 1100,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "BOX_TRUCK",
+        "name": "4.5T Truck",
+        "brand": null,
+        "model": null,
+        "code": null,
+        "seatbelts": 2,
+        "sleeps": null,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/346217/media-librarysgbgmk01jgindciDuFC"
+      },
+      "supplier": "Go With The Gecko",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/melbourne-to-sydney-RLC133807",
+      "region_link": "https://www.imoova.com/relocations/australia"
+    },
+    {
       "id": "133856",
       "reference": "RLC133856",
       "type": "RELOCATION",
@@ -4738,7 +4738,7 @@
       },
       "available_from": "2026-12-21",
       "available_to": "2026-12-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -4878,7 +4878,7 @@
       },
       "available_from": "2026-12-18",
       "available_to": "2027-01-21",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-21",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -4948,7 +4948,7 @@
       },
       "available_from": "2026-12-18",
       "available_to": "2027-01-10",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-09",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5018,7 +5018,7 @@
       },
       "available_from": "2026-12-18",
       "available_to": "2027-01-10",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-08",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5088,7 +5088,7 @@
       },
       "available_from": "2026-12-18",
       "available_to": "2027-01-10",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-09",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5158,7 +5158,7 @@
       },
       "available_from": "2026-12-21",
       "available_to": "2027-01-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-28",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "NIGHT",
       "rate_per_unit": {
@@ -5228,7 +5228,7 @@
       },
       "available_from": "2026-12-21",
       "available_to": "2027-01-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-28",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "NIGHT",
       "rate_per_unit": {
@@ -5298,7 +5298,7 @@
       },
       "available_from": "2026-12-21",
       "available_to": "2027-01-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-28",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "NIGHT",
       "rate_per_unit": {
@@ -5443,10 +5443,10 @@
         "latitude": 37.7749295,
         "longitude": -122.4194155
       },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-14",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-13",
+      "available_from": "2027-01-03",
+      "available_to": "2027-01-08",
+      "earliest_departure": "2027-01-03",
+      "latest_departure": "2027-01-07",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
         "amount": 1.0,
@@ -5479,10 +5479,17 @@
         "transmission": "AUTOMATIC",
         "self_contained": true,
         "has_kitchen": true,
-        "image": "https://assets.imoova.com/352772/media-library81rlh7b62kvufkHNaEO"
+        "image": "https://assets.imoova.com/354241/media-librarynp8ivf55puluenEWMMw"
       },
       "supplier": "Avanti Campervans",
-      "inclusions": [],
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": null,
+          "description": null,
+          "has_free_tank": true
+        }
+      ],
       "deal_link": "https://www.imoova.com/relocations/deal/las-vegas-to-san-francisco-RLC133966",
       "region_link": "https://www.imoova.com/relocations/usa"
     },
@@ -5655,7 +5662,7 @@
       },
       "available_from": "2026-12-21",
       "available_to": "2026-12-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -6269,7 +6276,7 @@
       },
       "available_from": "2026-12-28",
       "available_to": "2027-01-02",
-      "earliest_departure": "2026-12-28",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-01",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -6339,7 +6346,7 @@
       },
       "available_from": "2026-12-28",
       "available_to": "2027-01-02",
-      "earliest_departure": "2026-12-28",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2027-01-01",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -6378,146 +6385,6 @@
       "supplier": "Redspot",
       "inclusions": [],
       "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-gold-coast-RLC134027",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134029",
-      "reference": "RLC134029",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Sydney to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "69",
-        "name": "Sydney",
-        "state": "AU_NSW",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -33.8688197,
-        "longitude": 151.2092955
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2026-12-24",
-      "available_to": "2026-12-30",
-      "earliest_departure": "2026-12-27",
-      "latest_departure": "2026-12-29",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 1,
-      "extra_units_allowed": 1,
-      "extra_unit_rate": {
-        "amount": 329.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 1000,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "BOX_TRUCK",
-        "name": "4.5T Truck",
-        "brand": null,
-        "model": null,
-        "code": null,
-        "seatbelts": 2,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/333167/media-library0tn1aorrjka3boEkLAx"
-      },
-      "supplier": "Go With The Gecko",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/sydney-to-melbourne-RLC134029",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134048",
-      "reference": "RLC134048",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Narellan to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "841",
-        "name": "Narellan",
-        "state": "AU_NSW",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -34.0415335,
-        "longitude": 150.7323054
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2026-12-23",
-      "available_to": "2026-12-30",
-      "earliest_departure": "2026-12-27",
-      "latest_departure": "2026-12-29",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 1,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 140.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Ford Everest",
-        "brand": null,
-        "model": null,
-        "code": null,
-        "seatbelts": 7,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/239349/car2.jpg"
-      },
-      "supplier": "SIXT (Lawrence Group)",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/narellan-to-melbourne-RLC134048",
       "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
@@ -6619,7 +6486,7 @@
       },
       "available_from": "2026-12-23",
       "available_to": "2026-12-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -6689,7 +6556,7 @@
       },
       "available_from": "2026-12-23",
       "available_to": "2026-12-31",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -6814,146 +6681,6 @@
       "region_link": "https://www.imoova.com/relocations/new-zealand"
     },
     {
-      "id": "134126",
-      "reference": "RLC134126",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-10",
-      "available_to": "2027-01-19",
-      "earliest_departure": "2027-01-10",
-      "latest_departure": "2027-01-17",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Super Eco",
-        "brand": null,
-        "model": null,
-        "code": "ECAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134126",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134125",
-      "reference": "RLC134125",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-10",
-      "available_to": "2027-01-17",
-      "earliest_departure": "2027-01-10",
-      "latest_departure": "2027-01-15",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Compact Hybrid",
-        "brand": null,
-        "model": null,
-        "code": "CDAH",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/332650/media-library9knsrq030cl08c9296y"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134125",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
       "id": "134066",
       "reference": "RLC134066",
       "type": "RELOCATION",
@@ -7037,1700 +6764,6 @@
       "region_link": "https://www.imoova.com/relocations/new-zealand"
     },
     {
-      "id": "134130",
-      "reference": "RLC134130",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-10",
-      "available_to": "2027-01-19",
-      "earliest_departure": "2027-01-10",
-      "latest_departure": "2027-01-17",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 185.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "10 Seat Mini Bus AWD",
-        "brand": null,
-        "model": null,
-        "code": "FVDV",
-        "seatbelts": 10,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326829/media-libraryap16n2s08lm20yNrHJO"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134130",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134128",
-      "reference": "RLC134128",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-10",
-      "available_to": "2027-01-17",
-      "earliest_departure": "2027-01-10",
-      "latest_departure": "2027-01-15",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Intermediate",
-        "brand": null,
-        "model": null,
-        "code": "IDAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326828/media-libraryteh5fau8v27hbk1StLt"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134128",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134127",
-      "reference": "RLC134127",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-10",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-10",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Intermediate",
-        "brand": null,
-        "model": null,
-        "code": "IDAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326828/media-libraryteh5fau8v27hbk1StLt"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134127",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134112",
-      "reference": "RLC134112",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Airlie Beach to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "72",
-        "name": "Airlie Beach",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -20.2677525,
-        "longitude": 148.7155626
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2027-01-18",
-      "available_to": "2027-01-21",
-      "earliest_departure": "2027-01-18",
-      "latest_departure": "2027-01-19",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 1,
-      "extra_unit_rate": {
-        "amount": 90.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 3000,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAMPER_VAN",
-        "name": "MAXIE 4 DELUXE",
-        "brand": "Toyota",
-        "model": "Hiace",
-        "code": "campervan-4-berth",
-        "seatbelts": 4,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "UNSPECIFIED",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/353713/media-library9t0ql61hj1bid3Mp9Rr"
-      },
-      "supplier": "Camperman",
-      "inclusions": [
-        {
-          "type": "CHARGE",
-          "value": 7000,
-          "description": "Preparation charge",
-          "has_free_tank": false
-        }
-      ],
-      "deal_link": "https://www.imoova.com/relocations/deal/airlie-beach-to-melbourne-RLC134112",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134133",
-      "reference": "RLC134133",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Queenstown to Christchurch",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "23",
-        "name": "Queenstown",
-        "state": "NZ_OTA",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -45.0301511,
-        "longitude": 168.6615141
-      },
-      "dropoff": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "available_from": "2027-01-08",
-      "available_to": "2027-01-15",
-      "earliest_departure": "2027-01-08",
-      "latest_departure": "2027-01-15",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 0,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 185.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "12 Seater Mini Bus",
-        "brand": null,
-        "model": null,
-        "code": "FVAD",
-        "seatbelts": 12,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326839/media-librarye4dv0gsa55m058Ykg0o"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-christchurch-RLC134133",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134132",
-      "reference": "RLC134132",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-08",
-      "available_to": "2027-01-15",
-      "earliest_departure": "2027-01-08",
-      "latest_departure": "2027-01-13",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Super Eco",
-        "brand": null,
-        "model": null,
-        "code": "ECAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/337770/media-libraryrqfb7s2oslc4clO5aad"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134132",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134131",
-      "reference": "RLC134131",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-08",
-      "available_to": "2027-01-18",
-      "earliest_departure": "2027-01-08",
-      "latest_departure": "2027-01-16",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 150.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "SUV",
-        "name": "SUV",
-        "brand": null,
-        "model": null,
-        "code": "IFAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326834/media-library4jfn8ot5vg400yj5xnq"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134131",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134134",
-      "reference": "RLC134134",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Queenstown to Christchurch",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "23",
-        "name": "Queenstown",
-        "state": "NZ_OTA",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -45.0301511,
-        "longitude": 168.6615141
-      },
-      "dropoff": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "available_from": "2027-01-08",
-      "available_to": "2027-01-13",
-      "earliest_departure": "2027-01-08",
-      "latest_departure": "2027-01-13",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 0,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 185.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "10 Seat Mini Bus AWD",
-        "brand": null,
-        "model": null,
-        "code": "FVDV",
-        "seatbelts": 10,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/328400/media-libraryoph9c87etl7ne0ZxXLS"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-christchurch-RLC134134",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134137",
-      "reference": "RLC134137",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Super Eco",
-        "brand": null,
-        "model": null,
-        "code": "ECAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134137",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134136",
-      "reference": "RLC134136",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-14",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-12",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 120.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Station Wagon",
-        "brand": null,
-        "model": null,
-        "code": "IWAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326821/media-library196ddfou4339dDduUHf"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134136",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134135",
-      "reference": "RLC134135",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Intermediate Hybrid",
-        "brand": null,
-        "model": null,
-        "code": "IDAH",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/239349/car2.jpg"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134135",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134142",
-      "reference": "RLC134142",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-06",
-      "available_to": "2027-01-13",
-      "earliest_departure": "2027-01-06",
-      "latest_departure": "2027-01-11",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 120.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Family Sedan",
-        "brand": null,
-        "model": "Toyota Camry",
-        "code": "SDAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/327124/media-libraryeb5jihdae4hc3Okq6Dn"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134142",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134139",
-      "reference": "RLC134139",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Compact Eco",
-        "brand": null,
-        "model": null,
-        "code": "EDAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/239349/car2.jpg"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134139",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134138",
-      "reference": "RLC134138",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Queenstown to Christchurch",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "23",
-        "name": "Queenstown",
-        "state": "NZ_OTA",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -45.0301511,
-        "longitude": 168.6615141
-      },
-      "dropoff": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-12",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-12",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 0,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 120.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "8 Seater People Mover",
-        "brand": "Toyota",
-        "model": "Previa",
-        "code": "SVAV",
-        "seatbelts": 8,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326833/media-library0vl1b06pic4f0Tmlfg3"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-christchurch-RLC134138",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134143",
-      "reference": "RLC134143",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-06",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-06",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Super Eco",
-        "brand": null,
-        "model": null,
-        "code": "ECAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134143",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134141",
-      "reference": "RLC134141",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 90.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Station Wagon LT",
-        "brand": "Toyota",
-        "model": null,
-        "code": "ZWAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/239349/car2.jpg"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134141",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134140",
-      "reference": "RLC134140",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-16",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-14",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 150.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "SUV",
-        "name": "SUV",
-        "brand": null,
-        "model": null,
-        "code": "IFAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326834/media-library4jfn8ot5vg400yj5xnq"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134140",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134146",
-      "reference": "RLC134146",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-05",
-      "available_to": "2027-01-12",
-      "earliest_departure": "2027-01-05",
-      "latest_departure": "2027-01-10",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Intermediate",
-        "brand": null,
-        "model": null,
-        "code": "IDAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326828/media-libraryteh5fau8v27hbk1StLt"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134146",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134147",
-      "reference": "RLC134147",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-05",
-      "available_to": "2027-01-14",
-      "earliest_departure": "2027-01-05",
-      "latest_departure": "2027-01-12",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Super Eco",
-        "brand": null,
-        "model": null,
-        "code": "ECAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134147",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134144",
-      "reference": "RLC134144",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Queenstown to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "23",
-        "name": "Queenstown",
-        "state": "NZ_OTA",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -45.0301511,
-        "longitude": 168.6615141
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-06",
-      "available_to": "2027-01-14",
-      "earliest_departure": "2027-01-06",
-      "latest_departure": "2027-01-11",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Intermediate",
-        "brand": null,
-        "model": null,
-        "code": "IDAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/345957/media-libraryrinpagvi70nieNtMBCn"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-auckland-RLC134144",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134148",
-      "reference": "RLC134148",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Wellington",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "available_from": "2026-12-31",
-      "available_to": "2027-01-07",
-      "earliest_departure": "2026-12-31",
-      "latest_departure": "2027-01-05",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 185.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "10 Seat Mini Bus AWD",
-        "brand": null,
-        "model": null,
-        "code": "FVDV",
-        "seatbelts": 10,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/351838/media-librarypp0bkpiu7362fUmNsCQ"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-wellington-RLC134148",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134145",
-      "reference": "RLC134145",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-06",
-      "available_to": "2027-01-12",
-      "earliest_departure": "2027-01-06",
-      "latest_departure": "2027-01-10",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 125.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "SUV Compact",
-        "brand": null,
-        "model": "Toyota Yaris Cross",
-        "code": "CGAV",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326837/media-library0tu2u0svpo4p9f5VXka"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134145",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134149",
-      "reference": "RLC134149",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Wellington",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "available_from": "2026-12-31",
-      "available_to": "2027-01-10",
-      "earliest_departure": "2026-12-31",
-      "latest_departure": "2027-01-08",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 4,
-      "extra_unit_rate": {
-        "amount": 185.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "12 Seater Mini Bus",
-        "brand": null,
-        "model": null,
-        "code": "FVAD",
-        "seatbelts": 12,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/346788/media-libraryuo2udgfs9lc49HRdLsT"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-wellington-RLC134149",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134123",
-      "reference": "RLC134123",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Queenstown to Nelson",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "23",
-        "name": "Queenstown",
-        "state": "NZ_OTA",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -45.0301511,
-        "longitude": 168.6615141
-      },
-      "dropoff": {
-        "id": "149",
-        "name": "Nelson",
-        "state": "NZ_NSN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2707886,
-        "longitude": 173.2809786
-      },
-      "available_from": "2026-12-27",
-      "available_to": "2027-01-12",
-      "earliest_departure": "2026-12-28",
-      "latest_departure": "2027-01-12",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 0,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 170.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 50.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Merc CLK Convertible",
-        "brand": "Mercedes",
-        "model": "CLK",
-        "code": null,
-        "seatbelts": 4,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/354013/media-libraryv1ros9hn3uvreUwIt2p"
-      },
-      "supplier": "RentAClassic Ltd",
-      "inclusions": [
-        {
-          "type": "FUEL",
-          "value": null,
-          "description": null,
-          "has_free_tank": true
-        }
-      ],
-      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-nelson-RLC134123",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
       "id": "134152",
       "reference": "RLC134152",
       "type": "RELOCATION",
@@ -8738,7 +6771,7 @@
       "route": "Christchurch to Auckland",
       "region": "NZ",
       "region_slug": "new-zealand",
-      "vehicles_available": 20,
+      "vehicles_available": 18,
       "pickup": {
         "id": "21",
         "name": "Christchurch",
@@ -8821,7 +6854,7 @@
       "route": "Christchurch to Auckland",
       "region": "NZ",
       "region_slug": "new-zealand",
-      "vehicles_available": 13,
+      "vehicles_available": 12,
       "pickup": {
         "id": "21",
         "name": "Christchurch",
@@ -8980,6 +7013,3023 @@
       "region_link": "https://www.imoova.com/relocations/new-zealand"
     },
     {
+      "id": "134159",
+      "reference": "RLC134159",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-20",
+      "available_to": "2027-01-30",
+      "earliest_departure": "2027-01-20",
+      "latest_departure": "2027-01-29",
+      "hire_unit_type": "NIGHT",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 140.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 99.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1700,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "Oc Active Poptop 4 Auto Select",
+        "brand": null,
+        "model": null,
+        "code": "oc-active-poptop-4-auto-select",
+        "seatbelts": 4,
+        "sleeps": 4,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": false,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/332389/media-libraryeetgurqp77abcaYKXSk"
+      },
+      "supplier": "IC - NZ",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 25000,
+          "description": "",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-auckland-RLC134159",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134155",
+      "reference": "RLC134155",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-09",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-09",
+      "latest_departure": "2027-01-15",
+      "hire_unit_type": "NIGHT",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 220.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 99.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1700,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "Oc Active Standard 2 Auto Select",
+        "brand": "Fiat",
+        "model": "Ducato",
+        "code": "oc-active-standard-2-auto-select",
+        "seatbelts": 4,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/332390/media-librarymgi6mc59soreaQlbrhJ"
+      },
+      "supplier": "IC - NZ",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 25000,
+          "description": "",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-auckland-RLC134155",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134156",
+      "reference": "RLC134156",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-12",
+      "available_to": "2027-01-20",
+      "earliest_departure": "2027-01-12",
+      "latest_departure": "2027-01-19",
+      "hire_unit_type": "NIGHT",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 2,
+      "extra_unit_rate": {
+        "amount": 220.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 99.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1250,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "Oc Active Standard 2 Auto Select",
+        "brand": "Fiat",
+        "model": "Ducato",
+        "code": "oc-active-standard-2-auto-select",
+        "seatbelts": 4,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/332383/media-library8g2a1tgfgl2k0iS0iBg"
+      },
+      "supplier": "IC - NZ",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 25000,
+          "description": "",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134156",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134166",
+      "reference": "RLC134166",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 2,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-16",
+      "available_to": "2027-01-31",
+      "earliest_departure": "2027-01-16",
+      "latest_departure": "2027-01-30",
+      "hire_unit_type": "NIGHT",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 220.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 99.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1250,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "Oc Active Standard 2 Auto Select",
+        "brand": "Fiat",
+        "model": "Ducato",
+        "code": "oc-active-standard-2-auto-select",
+        "seatbelts": 4,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/332383/media-library8g2a1tgfgl2k0iS0iBg"
+      },
+      "supplier": "IC - NZ",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 25000,
+          "description": "",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134166",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134164",
+      "reference": "RLC134164",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-19",
+      "available_to": "2027-01-31",
+      "earliest_departure": "2027-01-19",
+      "latest_departure": "2027-01-30",
+      "hire_unit_type": "NIGHT",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 140.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 99.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1700,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "Oc Active Poptop 4 Auto Select",
+        "brand": null,
+        "model": null,
+        "code": "oc-active-poptop-4-auto-select",
+        "seatbelts": 4,
+        "sleeps": 4,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": false,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/332389/media-libraryeetgurqp77abcaYKXSk"
+      },
+      "supplier": "IC - NZ",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 25000,
+          "description": "",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-auckland-RLC134164",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134163",
+      "reference": "RLC134163",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-21",
+      "available_to": "2027-01-31",
+      "earliest_departure": "2027-01-21",
+      "latest_departure": "2027-01-30",
+      "hire_unit_type": "NIGHT",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 220.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 99.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1700,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "Oc Active Standard 2 Auto Select",
+        "brand": "Fiat",
+        "model": "Ducato",
+        "code": "oc-active-standard-2-auto-select",
+        "seatbelts": 4,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/332390/media-librarymgi6mc59soreaQlbrhJ"
+      },
+      "supplier": "IC - NZ",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 25000,
+          "description": "",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-auckland-RLC134163",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134168",
+      "reference": "RLC134168",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Las Vegas to Los Angeles",
+      "region": "US",
+      "region_slug": "usa",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "14",
+        "name": "Las Vegas",
+        "state": "US_NV",
+        "region": "US",
+        "region_slug": "usa",
+        "latitude": 36.171563,
+        "longitude": -115.1391009
+      },
+      "dropoff": {
+        "id": "12",
+        "name": "Los Angeles",
+        "state": "US_CA",
+        "region": "US",
+        "region_slug": "usa",
+        "latitude": 34.0549076,
+        "longitude": -118.242643
+      },
+      "available_from": "2026-12-29",
+      "available_to": "2027-01-03",
+      "earliest_departure": "2026-12-29",
+      "latest_departure": "2027-01-03",
+      "hire_unit_type": "DAY",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "USD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "USD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "USD"
+      },
+      "distance_allowed": 500,
+      "measurement": "IMPERIAL",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "4 Berth Class B Van",
+        "brand": null,
+        "model": null,
+        "code": null,
+        "seatbelts": 4,
+        "sleeps": 4,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/354240/media-librarydubpo06caeso8SMAmLB"
+      },
+      "supplier": "El Monte",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/las-vegas-to-los-angeles-RLC134168",
+      "region_link": "https://www.imoova.com/relocations/usa"
+    },
+    {
+      "id": "134172",
+      "reference": "RLC134172",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Queenstown",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "available_from": "2027-01-08",
+      "available_to": "2027-01-18",
+      "earliest_departure": "2027-01-08",
+      "latest_departure": "2027-01-17",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 4,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 0,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 69.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Toyota Prius Hybrid",
+        "brand": "Toyota",
+        "model": "Prius Hybrid",
+        "code": null,
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "HYBRID",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/354255/media-libraryn9pqce4abt9neM64ZFm"
+      },
+      "supplier": "A Rentals",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": null,
+          "description": null,
+          "has_free_tank": true
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-queenstown-RLC134172",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134169",
+      "reference": "RLC134169",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Christchurch",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "available_from": "2027-01-05",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-05",
+      "latest_departure": "2027-01-15",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 0,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 69.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Toyota Aqua Hybrid",
+        "brand": "Toyota",
+        "model": "Aqua Hybrid",
+        "code": null,
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "HYBRID",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/354257/media-libraryhe379quq6r2s9JY6Ygi"
+      },
+      "supplier": "A Rentals",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": null,
+          "description": null,
+          "has_free_tank": true
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-christchurch-RLC134169",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134170",
+      "reference": "RLC134170",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Queenstown",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "available_from": "2027-01-05",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-05",
+      "latest_departure": "2027-01-15",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 4,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 0,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 69.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Toyota Aqua Hybrid",
+        "brand": "Toyota",
+        "model": "Aqua Hybrid",
+        "code": null,
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "HYBRID",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/354256/media-librarypgci05ufjg3r1DT2JbI"
+      },
+      "supplier": "A Rentals",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": null,
+          "description": null,
+          "has_free_tank": true
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-queenstown-RLC134170",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134171",
+      "reference": "RLC134171",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Christchurch",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "available_from": "2027-01-08",
+      "available_to": "2027-01-18",
+      "earliest_departure": "2027-01-08",
+      "latest_departure": "2027-01-17",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 0,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 69.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Toyota Prius Hybrid",
+        "brand": "Toyota",
+        "model": "Prius Hybrid",
+        "code": null,
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "HYBRID",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/335129/media-libraryvcrelt44rrdgc7SG66g"
+      },
+      "supplier": "A Rentals",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": null,
+          "description": null,
+          "has_free_tank": true
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-christchurch-RLC134171",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134178",
+      "reference": "RLC134178",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Brisbane to Sydney",
+      "region": "AU",
+      "region_slug": "australia",
+      "vehicles_available": 3,
+      "pickup": {
+        "id": "73",
+        "name": "Brisbane",
+        "state": "AU_QLD",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -27.4704528,
+        "longitude": 153.0260341
+      },
+      "dropoff": {
+        "id": "69",
+        "name": "Sydney",
+        "state": "AU_NSW",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -33.8688197,
+        "longitude": 151.2092955
+      },
+      "available_from": "2027-01-03",
+      "available_to": "2027-01-05",
+      "earliest_departure": "2027-01-03",
+      "latest_departure": "2027-01-03",
+      "hire_unit_type": "DAY",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "AUD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 3,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "AUD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 59.0,
+        "currency": "AUD"
+      },
+      "distance_allowed": 1350,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "2 Berth Toilet & Shower",
+        "brand": null,
+        "model": null,
+        "code": "2RE",
+        "seatbelts": 2,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/336712/media-library5qhjphtsfi672s0yXUD"
+      },
+      "supplier": "Britz AU",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-sydney-RLC134178",
+      "region_link": "https://www.imoova.com/relocations/australia"
+    },
+    {
+      "id": "134180",
+      "reference": "RLC134180",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Brisbane to Cairns",
+      "region": "AU",
+      "region_slug": "australia",
+      "vehicles_available": 2,
+      "pickup": {
+        "id": "73",
+        "name": "Brisbane",
+        "state": "AU_QLD",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -27.4704528,
+        "longitude": 153.0260341
+      },
+      "dropoff": {
+        "id": "74",
+        "name": "Cairns",
+        "state": "AU_QLD",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -16.9203476,
+        "longitude": 145.7709529
+      },
+      "available_from": "2026-12-31",
+      "available_to": "2026-01-04",
+      "earliest_departure": "2026-12-31",
+      "latest_departure": "2026-01-01",
+      "hire_unit_type": "DAY",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "AUD"
+      },
+      "included_units": 4,
+      "minimum_hire_units": 4,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "AUD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 59.0,
+        "currency": "AUD"
+      },
+      "distance_allowed": 2400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "MOTOR_HOME",
+        "name": "6 Berth Motorhome",
+        "brand": null,
+        "model": null,
+        "code": "6RE",
+        "seatbelts": 6,
+        "sleeps": null,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/327102/media-library8oeibl051kmk2Cc7WC7"
+      },
+      "supplier": "Britz AU",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-cairns-RLC134180",
+      "region_link": "https://www.imoova.com/relocations/australia"
+    },
+    {
+      "id": "134182",
+      "reference": "RLC134182",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-03",
+      "available_to": "2027-01-06",
+      "earliest_departure": "2027-01-03",
+      "latest_departure": "2027-01-05",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 1,
+      "extra_units_allowed": 0,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 69.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Toyota Aqua Hybrid",
+        "brand": "Toyota",
+        "model": "Aqua Hybrid",
+        "code": null,
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "HYBRID",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/351318/media-library6s7fcmbt86vvcf9lhGb"
+      },
+      "supplier": "A Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134182",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134183",
+      "reference": "RLC134183",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Cairns to Brisbane",
+      "region": "AU",
+      "region_slug": "australia",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "74",
+        "name": "Cairns",
+        "state": "AU_QLD",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -16.9203476,
+        "longitude": 145.7709529
+      },
+      "dropoff": {
+        "id": "73",
+        "name": "Brisbane",
+        "state": "AU_QLD",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -27.4704528,
+        "longitude": 153.0260341
+      },
+      "available_from": "2026-12-29",
+      "available_to": "2027-01-01",
+      "earliest_departure": "2026-12-29",
+      "latest_departure": "2026-12-29",
+      "hire_unit_type": "DAY",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "AUD"
+      },
+      "included_units": 4,
+      "minimum_hire_units": 4,
+      "extra_units_allowed": 0,
+      "extra_unit_rate": {
+        "amount": 120.0,
+        "currency": "AUD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 59.0,
+        "currency": "AUD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "MOTOR_HOME",
+        "name": "6 Berth Motorhome",
+        "brand": "Kea",
+        "model": "River",
+        "code": "6BT",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/354358/media-library1be99p56hmp25PeJToy"
+      },
+      "supplier": "Auto Sleepers",
+      "inclusions": [
+        {
+          "type": "FUEL",
+          "value": 30000,
+          "description": "Refund against receipts",
+          "has_free_tank": false
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/cairns-to-brisbane-RLC134183",
+      "region_link": "https://www.imoova.com/relocations/australia"
+    },
+    {
+      "id": "134185",
+      "reference": "RLC134185",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-12",
+      "available_to": "2027-01-21",
+      "earliest_departure": "2027-01-12",
+      "latest_departure": "2027-01-19",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 125.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "SUV Compact",
+        "brand": null,
+        "model": "Toyota Yaris Cross",
+        "code": "CGAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/331861/media-librarynhudi8s6s0ajckN5QqK"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134185",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134187",
+      "reference": "RLC134187",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-11",
+      "available_to": "2027-01-20",
+      "earliest_departure": "2027-01-11",
+      "latest_departure": "2027-01-18",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 65.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Small Car",
+        "brand": null,
+        "model": null,
+        "code": "Zeal-B",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/239349/car2.jpg"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134187",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134184",
+      "reference": "RLC134184",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-12",
+      "available_to": "2027-01-21",
+      "earliest_departure": "2027-01-12",
+      "latest_departure": "2027-01-19",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 120.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Station Wagon",
+        "brand": null,
+        "model": null,
+        "code": "IWAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/327121/media-librarycgqc6grqo6507hVgGgE"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134184",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134186",
+      "reference": "RLC134186",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-11",
+      "available_to": "2027-01-20",
+      "earliest_departure": "2027-01-11",
+      "latest_departure": "2027-01-18",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate LT",
+        "brand": null,
+        "model": null,
+        "code": "Zeal-I",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/328401/media-librarytsh9m221lak46SbpfwY"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134186",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134193",
+      "reference": "RLC134193",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-10",
+      "available_to": "2027-01-17",
+      "earliest_departure": "2027-01-10",
+      "latest_departure": "2027-01-15",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Compact Hybrid",
+        "brand": null,
+        "model": null,
+        "code": "CDAH",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/332650/media-library9knsrq030cl08c9296y"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134193",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134194",
+      "reference": "RLC134194",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Christchurch",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "available_from": "2027-01-08",
+      "available_to": "2027-01-13",
+      "earliest_departure": "2027-01-08",
+      "latest_departure": "2027-01-13",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 0,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 185.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "MINI_VAN",
+        "name": "10 Seat Mini Bus AWD",
+        "brand": null,
+        "model": null,
+        "code": "FVDV",
+        "seatbelts": 10,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/328400/media-libraryoph9c87etl7ne0ZxXLS"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-christchurch-RLC134194",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134191",
+      "reference": "RLC134191",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-10",
+      "available_to": "2027-01-17",
+      "earliest_departure": "2027-01-10",
+      "latest_departure": "2027-01-15",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate",
+        "brand": null,
+        "model": null,
+        "code": "IDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326828/media-libraryteh5fau8v27hbk1StLt"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134191",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134195",
+      "reference": "RLC134195",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-08",
+      "available_to": "2027-01-15",
+      "earliest_departure": "2027-01-08",
+      "latest_departure": "2027-01-13",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Super Eco",
+        "brand": null,
+        "model": null,
+        "code": "ECAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/337770/media-libraryrqfb7s2oslc4clO5aad"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134195",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134188",
+      "reference": "RLC134188",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-11",
+      "available_to": "2027-01-18",
+      "earliest_departure": "2027-01-11",
+      "latest_departure": "2027-01-16",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Super Eco",
+        "brand": null,
+        "model": null,
+        "code": "ECAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/337770/media-libraryrqfb7s2oslc4clO5aad"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134188",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134190",
+      "reference": "RLC134190",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-10",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-10",
+      "latest_departure": "2027-01-14",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate",
+        "brand": null,
+        "model": null,
+        "code": "IDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326828/media-libraryteh5fau8v27hbk1StLt"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134190",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134189",
+      "reference": "RLC134189",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-11",
+      "available_to": "2027-01-20",
+      "earliest_departure": "2027-01-11",
+      "latest_departure": "2027-01-18",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate",
+        "brand": null,
+        "model": null,
+        "code": "IDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/336063/media-librarylrrn6k09g2hicyTG9vp"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134189",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134192",
+      "reference": "RLC134192",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-10",
+      "available_to": "2027-01-19",
+      "earliest_departure": "2027-01-10",
+      "latest_departure": "2027-01-17",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Super Eco",
+        "brand": null,
+        "model": null,
+        "code": "ECAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134192",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134203",
+      "reference": "RLC134203",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-06",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-06",
+      "latest_departure": "2027-01-14",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Super Eco",
+        "brand": null,
+        "model": null,
+        "code": "ECAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134203",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134201",
+      "reference": "RLC134201",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-07",
+      "available_to": "2027-01-14",
+      "earliest_departure": "2027-01-07",
+      "latest_departure": "2027-01-12",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 120.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Station Wagon",
+        "brand": null,
+        "model": null,
+        "code": "IWAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326821/media-library196ddfou4339dDduUHf"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134201",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134202",
+      "reference": "RLC134202",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-07",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-07",
+      "latest_departure": "2027-01-14",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Super Eco",
+        "brand": null,
+        "model": null,
+        "code": "ECAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134202",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134197",
+      "reference": "RLC134197",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Christchurch",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "available_from": "2027-01-08",
+      "available_to": "2027-01-15",
+      "earliest_departure": "2027-01-08",
+      "latest_departure": "2027-01-15",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 0,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 185.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "MINI_VAN",
+        "name": "12 Seater Mini Bus",
+        "brand": null,
+        "model": null,
+        "code": "FVAD",
+        "seatbelts": 12,
+        "sleeps": null,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326839/media-librarye4dv0gsa55m058Ykg0o"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-christchurch-RLC134197",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134199",
+      "reference": "RLC134199",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-07",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-07",
+      "latest_departure": "2027-01-14",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Compact Eco",
+        "brand": null,
+        "model": null,
+        "code": "EDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/239349/car2.jpg"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134199",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134196",
+      "reference": "RLC134196",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-08",
+      "available_to": "2027-01-18",
+      "earliest_departure": "2027-01-08",
+      "latest_departure": "2027-01-16",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 150.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "SUV",
+        "name": "SUV",
+        "brand": null,
+        "model": null,
+        "code": "IFAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326834/media-library4jfn8ot5vg400yj5xnq"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134196",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134198",
+      "reference": "RLC134198",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-07",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-07",
+      "latest_departure": "2027-01-14",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 150.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "SUV",
+        "name": "SUV",
+        "brand": null,
+        "model": null,
+        "code": "IFAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326834/media-library4jfn8ot5vg400yj5xnq"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134198",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134200",
+      "reference": "RLC134200",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-07",
+      "available_to": "2027-01-16",
+      "earliest_departure": "2027-01-07",
+      "latest_departure": "2027-01-14",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate Hybrid",
+        "brand": null,
+        "model": null,
+        "code": "IDAH",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/239349/car2.jpg"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134200",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134210",
+      "reference": "RLC134210",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2026-12-29",
+      "available_to": "2027-01-07",
+      "earliest_departure": "2026-12-29",
+      "latest_departure": "2027-01-05",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "SUV",
+        "name": "SUV AWD LT",
+        "brand": "Toyota",
+        "model": "RAV4",
+        "code": "Zeal-R4-AWD",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326825/media-libraryf5rk1dolhoiv7IoNdKK"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134210",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134209",
+      "reference": "RLC134209",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2026-12-29",
+      "available_to": "2027-01-08",
+      "earliest_departure": "2026-12-29",
+      "latest_departure": "2027-01-06",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "SUV",
+        "name": "SUV AWD LT",
+        "brand": "Toyota",
+        "model": "RAV4",
+        "code": "Zeal-R4-AWD",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326825/media-libraryf5rk1dolhoiv7IoNdKK"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134209",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134208",
+      "reference": "RLC134208",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-03",
+      "available_to": "2027-01-12",
+      "earliest_departure": "2027-01-03",
+      "latest_departure": "2027-01-10",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "SUV",
+        "name": "SUV AWD LT",
+        "brand": "Toyota",
+        "model": "RAV4",
+        "code": "Zeal-R4-AWD",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326825/media-libraryf5rk1dolhoiv7IoNdKK"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134208",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134207",
+      "reference": "RLC134207",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-05",
+      "available_to": "2027-01-14",
+      "earliest_departure": "2027-01-05",
+      "latest_departure": "2027-01-12",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Super Eco",
+        "brand": null,
+        "model": null,
+        "code": "ECAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/353274/media-libraryp2ugbpqkqvgr7NbYX2E"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134207",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134204",
+      "reference": "RLC134204",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-06",
+      "available_to": "2027-01-13",
+      "earliest_departure": "2027-01-06",
+      "latest_departure": "2027-01-11",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 120.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Family Sedan",
+        "brand": null,
+        "model": "Toyota Camry",
+        "code": "SDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/327124/media-libraryeb5jihdae4hc3Okq6Dn"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134204",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134206",
+      "reference": "RLC134206",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Wellington to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "123",
+        "name": "Wellington",
+        "state": "NZ_WGN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -41.2923814,
+        "longitude": 174.7787463
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-05",
+      "available_to": "2027-01-12",
+      "earliest_departure": "2027-01-05",
+      "latest_departure": "2027-01-10",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 2,
+      "minimum_hire_units": 2,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 850,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate",
+        "brand": null,
+        "model": null,
+        "code": "IDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/326828/media-libraryteh5fau8v27hbk1StLt"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134206",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134205",
+      "reference": "RLC134205",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Queenstown to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 1,
+      "pickup": {
+        "id": "23",
+        "name": "Queenstown",
+        "state": "NZ_OTA",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -45.0301511,
+        "longitude": 168.6615141
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-06",
+      "available_to": "2027-01-14",
+      "earliest_departure": "2027-01-06",
+      "latest_departure": "2027-01-11",
+      "hire_unit_type": "TWENTY_FOUR_HOURS",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 3,
+      "minimum_hire_units": 3,
+      "extra_units_allowed": 4,
+      "extra_unit_rate": {
+        "amount": 80.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 49.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": null,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAR",
+        "name": "Intermediate",
+        "brand": null,
+        "model": null,
+        "code": "IDAV",
+        "seatbelts": 5,
+        "sleeps": null,
+        "fuel": "GASOLINE",
+        "transmission": "AUTOMATIC",
+        "self_contained": null,
+        "has_kitchen": null,
+        "image": "https://assets.imoova.com/345957/media-libraryrinpagvi70nieNtMBCn"
+      },
+      "supplier": "Mode Rentals",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-auckland-RLC134205",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
       "id": "54141",
       "reference": "RLC054141",
       "type": "RELOCATION",
@@ -8987,7 +10037,7 @@
       "route": "Perth to Esperance",
       "region": "AU",
       "region_slug": "australia",
-      "vehicles_available": 2,
+      "vehicles_available": 1,
       "pickup": {
         "id": "68",
         "name": "Perth",
@@ -9008,7 +10058,7 @@
       },
       "available_from": "2026-09-09",
       "available_to": "2027-01-02",
-      "earliest_departure": "2026-12-27",
+      "earliest_departure": "2026-12-29",
       "latest_departure": "2026-12-31",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
