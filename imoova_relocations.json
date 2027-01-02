@@ -1,242 +1,11 @@
 {
   "source": "https://www.imoova.com/relocations",
-  "scraped_at": "2027-01-01T12:56:01+00:00",
+  "scraped_at": "2027-01-02T11:36:04+00:00",
   "status_filter": [
     "READY"
   ],
-  "deal_count": 133,
+  "deal_count": 123,
   "deals": [
-    {
-      "id": "134391",
-      "reference": "RLC134391",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Brisbane to Cairns",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "73",
-        "name": "Brisbane",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -27.4704528,
-        "longitude": 153.0260341
-      },
-      "dropoff": {
-        "id": "74",
-        "name": "Cairns",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -16.9203476,
-        "longitude": 145.7709529
-      },
-      "available_from": "2027-01-07",
-      "available_to": "2027-01-10",
-      "earliest_departure": "2027-01-07",
-      "latest_departure": "2027-01-08",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 4,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 0,
-      "extra_unit_rate": {
-        "amount": 220.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 1950,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MOTOR_HOME",
-        "name": "6 Berth Motorhome",
-        "brand": null,
-        "model": null,
-        "code": "6 Berth",
-        "seatbelts": 6,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/330767/media-libraryoagdv5vdehde80P8yRX"
-      },
-      "supplier": "Cruisin' Motorhomes",
-      "inclusions": [
-        {
-          "type": "OTHER",
-          "value": null,
-          "description": "Free LPG and Table and Chairs",
-          "has_free_tank": false
-        }
-      ],
-      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-cairns-RLC134391",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134393",
-      "reference": "RLC134393",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Brisbane to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "73",
-        "name": "Brisbane",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -27.4704528,
-        "longitude": 153.0260341
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2027-01-14",
-      "available_to": "2027-01-17",
-      "earliest_departure": "2027-01-14",
-      "latest_departure": "2027-01-15",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 4,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 0,
-      "extra_unit_rate": {
-        "amount": 180.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 1950,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAMPER_VAN",
-        "name": "Tamar",
-        "brand": null,
-        "model": null,
-        "code": "Tamar",
-        "seatbelts": 2,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/355134/media-libraryl4qlf4e0e3ba706vLvY"
-      },
-      "supplier": "Cruisin' Motorhomes",
-      "inclusions": [
-        {
-          "type": "OTHER",
-          "value": null,
-          "description": "Free LPG and Table and Chairs",
-          "has_free_tank": false
-        }
-      ],
-      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-melbourne-RLC134393",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134392",
-      "reference": "RLC134392",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Brisbane to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "73",
-        "name": "Brisbane",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -27.4704528,
-        "longitude": 153.0260341
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2027-01-15",
-      "available_to": "2027-01-18",
-      "earliest_departure": "2027-01-15",
-      "latest_departure": "2027-01-16",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 4,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 0,
-      "extra_unit_rate": {
-        "amount": 180.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 1950,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAMPER_VAN",
-        "name": "Tamar",
-        "brand": null,
-        "model": null,
-        "code": "Tamar",
-        "seatbelts": 2,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/355134/media-libraryl4qlf4e0e3ba706vLvY"
-      },
-      "supplier": "Cruisin' Motorhomes",
-      "inclusions": [
-        {
-          "type": "OTHER",
-          "value": null,
-          "description": "Free LPG and Table and Chairs",
-          "has_free_tank": false
-        }
-      ],
-      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-melbourne-RLC134392",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
     {
       "id": "134234",
       "reference": "RLC134234",
@@ -305,6 +74,159 @@
       "supplier": "Go With The Gecko",
       "inclusions": [],
       "deal_link": "https://www.imoova.com/relocations/deal/rockhampton-to-brisbane-RLC134234",
+      "region_link": "https://www.imoova.com/relocations/australia"
+    },
+    {
+      "id": "134377",
+      "reference": "RLC134377",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Christchurch to Auckland",
+      "region": "NZ",
+      "region_slug": "new-zealand",
+      "vehicles_available": 14,
+      "pickup": {
+        "id": "21",
+        "name": "Christchurch",
+        "state": "NZ_CAN",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -43.5320301,
+        "longitude": 172.636648
+      },
+      "dropoff": {
+        "id": "22",
+        "name": "Auckland",
+        "state": "NZ_AUK",
+        "region": "NZ",
+        "region_slug": "new-zealand",
+        "latitude": -36.8508827,
+        "longitude": 174.7644881
+      },
+      "available_from": "2027-01-20",
+      "available_to": "2027-02-01",
+      "earliest_departure": "2027-01-20",
+      "latest_departure": "2027-01-30",
+      "hire_unit_type": "DAY",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "NZD"
+      },
+      "included_units": 4,
+      "minimum_hire_units": 3,
+      "extra_units_allowed": 3,
+      "extra_unit_rate": {
+        "amount": 150.0,
+        "currency": "NZD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 64.0,
+        "currency": "NZD"
+      },
+      "distance_allowed": 1350,
+      "measurement": "METRIC",
+      "is_ferry_required": true,
+      "vehicle": {
+        "type": "MOTOR_HOME",
+        "name": "2 Berth Motorhome",
+        "brand": null,
+        "model": null,
+        "code": "2RE",
+        "seatbelts": 2,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/352299/media-libraryfncdnbrpqh3rft7uQkG"
+      },
+      "supplier": "Britz NZ",
+      "inclusions": [
+        {
+          "type": "FERRY",
+          "value": null,
+          "description": "Free ferry for vehicle and one driver.",
+          "has_free_tank": false
+        },
+        {
+          "type": "FUEL",
+          "value": null,
+          "description": null,
+          "has_free_tank": true
+        }
+      ],
+      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134377",
+      "region_link": "https://www.imoova.com/relocations/new-zealand"
+    },
+    {
+      "id": "134455",
+      "reference": "RLC134455",
+      "type": "RELOCATION",
+      "status": "READY",
+      "route": "Cairns to Sydney",
+      "region": "AU",
+      "region_slug": "australia",
+      "vehicles_available": 6,
+      "pickup": {
+        "id": "74",
+        "name": "Cairns",
+        "state": "AU_QLD",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -16.9203476,
+        "longitude": 145.7709529
+      },
+      "dropoff": {
+        "id": "69",
+        "name": "Sydney",
+        "state": "AU_NSW",
+        "region": "AU",
+        "region_slug": "australia",
+        "latitude": -33.8688197,
+        "longitude": 151.2092955
+      },
+      "available_from": "2027-01-11",
+      "available_to": "2027-01-23",
+      "earliest_departure": "2027-01-11",
+      "latest_departure": "2027-01-18",
+      "hire_unit_type": "DAY",
+      "rate_per_unit": {
+        "amount": 1.0,
+        "currency": "AUD"
+      },
+      "included_units": 6,
+      "minimum_hire_units": 6,
+      "extra_units_allowed": 1,
+      "extra_unit_rate": {
+        "amount": 100.0,
+        "currency": "AUD"
+      },
+      "retail_rate": null,
+      "booking_fee": {
+        "amount": 59.0,
+        "currency": "AUD"
+      },
+      "distance_allowed": 3400,
+      "measurement": "METRIC",
+      "is_ferry_required": false,
+      "vehicle": {
+        "type": "CAMPER_VAN",
+        "name": "2 Berth Toilet & Shower",
+        "brand": null,
+        "model": null,
+        "code": "2RE",
+        "seatbelts": 2,
+        "sleeps": 2,
+        "fuel": "DIESEL",
+        "transmission": "AUTOMATIC",
+        "self_contained": true,
+        "has_kitchen": true,
+        "image": "https://assets.imoova.com/354451/media-librarydtntjrrj2i8abd9P52F"
+      },
+      "supplier": "Britz AU",
+      "inclusions": [],
+      "deal_link": "https://www.imoova.com/relocations/deal/cairns-to-sydney-RLC134455",
       "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
@@ -490,7 +412,7 @@
       },
       "available_from": "2027-01-01",
       "available_to": "2027-01-07",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-06",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -686,146 +608,6 @@
       "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
-      "id": "134402",
-      "reference": "RLC134402",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Brisbane to Sydney",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "73",
-        "name": "Brisbane",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -27.4704528,
-        "longitude": 153.0260341
-      },
-      "dropoff": {
-        "id": "69",
-        "name": "Sydney",
-        "state": "AU_NSW",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -33.8688197,
-        "longitude": 151.2092955
-      },
-      "available_from": "2027-01-11",
-      "available_to": "2027-01-19",
-      "earliest_departure": "2027-01-11",
-      "latest_departure": "2027-01-17",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 3,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 1,
-      "extra_unit_rate": {
-        "amount": 100.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 1350,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAMPER_VAN",
-        "name": "2 Berth Hi-Top",
-        "brand": null,
-        "model": null,
-        "code": "2REX",
-        "seatbelts": 2,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/327506/media-library58c72qlf65mo2ae5a1u"
-      },
-      "supplier": "Britz AU",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-sydney-RLC134402",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134403",
-      "reference": "RLC134403",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Cairns to Sydney",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 8,
-      "pickup": {
-        "id": "74",
-        "name": "Cairns",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -16.9203476,
-        "longitude": 145.7709529
-      },
-      "dropoff": {
-        "id": "69",
-        "name": "Sydney",
-        "state": "AU_NSW",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -33.8688197,
-        "longitude": 151.2092955
-      },
-      "available_from": "2027-01-11",
-      "available_to": "2027-01-23",
-      "earliest_departure": "2027-01-11",
-      "latest_departure": "2027-01-18",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 6,
-      "minimum_hire_units": 6,
-      "extra_units_allowed": 1,
-      "extra_unit_rate": {
-        "amount": 100.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 3400,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAMPER_VAN",
-        "name": "2 Berth Toilet & Shower",
-        "brand": null,
-        "model": null,
-        "code": "2RE",
-        "seatbelts": 2,
-        "sleeps": 2,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/354451/media-librarydtntjrrj2i8abd9P52F"
-      },
-      "supplier": "Britz AU",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/cairns-to-sydney-RLC134403",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
       "id": "134378",
       "reference": "RLC134378",
       "type": "RELOCATION",
@@ -833,7 +615,7 @@
       "route": "Christchurch to Auckland",
       "region": "NZ",
       "region_slug": "new-zealand",
-      "vehicles_available": 17,
+      "vehicles_available": 15,
       "pickup": {
         "id": "21",
         "name": "Christchurch",
@@ -907,76 +689,6 @@
       ],
       "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134378",
       "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134237",
-      "reference": "RLC134237",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Perth to Melbourne",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "68",
-        "name": "Perth",
-        "state": "AU_WA",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -31.9513993,
-        "longitude": 115.8616783
-      },
-      "dropoff": {
-        "id": "66",
-        "name": "Melbourne",
-        "state": "AU_VIC",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -37.8136276,
-        "longitude": 144.9630576
-      },
-      "available_from": "2027-01-31",
-      "available_to": "2027-02-07",
-      "earliest_departure": "2027-01-31",
-      "latest_departure": "2027-02-06",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 5,
-      "minimum_hire_units": 1,
-      "extra_units_allowed": 1,
-      "extra_unit_rate": {
-        "amount": 329.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 3700,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "BOX_TRUCK",
-        "name": "4.5T Truck",
-        "brand": null,
-        "model": null,
-        "code": null,
-        "seatbelts": 2,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/331790/media-library8o49ac48p3dm1GMB7GG"
-      },
-      "supplier": "Go With The Gecko",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/perth-to-melbourne-RLC134237",
-      "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
       "id": "134412",
@@ -1187,216 +899,6 @@
       "inclusions": [],
       "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134428",
       "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134430",
-      "reference": "RLC134430",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Queenstown to Christchurch",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "23",
-        "name": "Queenstown",
-        "state": "NZ_OTA",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -45.0301511,
-        "longitude": 168.6615141
-      },
-      "dropoff": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "available_from": "2027-01-11",
-      "available_to": "2027-01-17",
-      "earliest_departure": "2027-01-11",
-      "latest_departure": "2027-01-17",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 0,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 150.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "SUV",
-        "name": "SUV Hybrid",
-        "brand": null,
-        "model": null,
-        "code": "IFDH",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "HYBRID",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/326827/media-libraryrf01sgcdfoe2dcH444H"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/queenstown-to-christchurch-RLC134430",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
-      "id": "134249",
-      "reference": "RLC134249",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Launceston to Hobart",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 2,
-      "pickup": {
-        "id": "128",
-        "name": "Launceston",
-        "state": "AU_TAS",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -41.439068,
-        "longitude": 147.1357671
-      },
-      "dropoff": {
-        "id": "96",
-        "name": "Hobart",
-        "state": "AU_TAS",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -42.8826055,
-        "longitude": 147.3257196
-      },
-      "available_from": "2026-12-31",
-      "available_to": "2027-01-04",
-      "earliest_departure": "2027-01-01",
-      "latest_departure": "2027-01-03",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 1,
-      "minimum_hire_units": 1,
-      "extra_units_allowed": 0,
-      "extra_unit_rate": {
-        "amount": 120.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "MINI_VAN",
-        "name": "8 seater Van",
-        "brand": null,
-        "model": null,
-        "code": "PVAR",
-        "seatbelts": 8,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/354596/media-library3ad3ssmtn5pqa3157tk"
-      },
-      "supplier": "Redspot",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/launceston-to-hobart-RLC134249",
-      "region_link": "https://www.imoova.com/relocations/australia"
-    },
-    {
-      "id": "134321",
-      "reference": "RLC134321",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Perth to Adelaide",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "68",
-        "name": "Perth",
-        "state": "AU_WA",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -31.9513993,
-        "longitude": 115.8616783
-      },
-      "dropoff": {
-        "id": "65",
-        "name": "Adelaide",
-        "state": "AU_SA",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -34.9284989,
-        "longitude": 138.6007456
-      },
-      "available_from": "2027-01-13",
-      "available_to": "2027-02-28",
-      "earliest_departure": "2027-01-13",
-      "latest_departure": "2027-02-23",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "AUD"
-      },
-      "included_units": 10,
-      "minimum_hire_units": 5,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 100.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": 5000,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Sedan",
-        "brand": null,
-        "model": null,
-        "code": null,
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/354907/media-libraryr94am4s56osiarzkOdx"
-      },
-      "supplier": "Bargain Car Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/perth-to-adelaide-RLC134321",
-      "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
       "id": "134447",
@@ -2939,76 +2441,6 @@
       "region_link": "https://www.imoova.com/relocations/new-zealand"
     },
     {
-      "id": "134434",
-      "reference": "RLC134434",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Wellington to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 1,
-      "pickup": {
-        "id": "123",
-        "name": "Wellington",
-        "state": "NZ_WGN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -41.2923814,
-        "longitude": 174.7787463
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-10",
-      "available_to": "2027-01-17",
-      "earliest_departure": "2027-01-10",
-      "latest_departure": "2027-01-15",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 2,
-      "minimum_hire_units": 2,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 80.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 49.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 850,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Compact Hybrid",
-        "brand": null,
-        "model": null,
-        "code": "CDAH",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/332650/media-library9knsrq030cl08c9296y"
-      },
-      "supplier": "Mode Rentals",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/wellington-to-auckland-RLC134434",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
       "id": "134451",
       "reference": "RLC134451",
       "type": "RELOCATION",
@@ -4227,7 +3659,7 @@
       },
       "available_from": "2027-01-02",
       "available_to": "2027-01-11",
-      "earliest_departure": "2027-01-02",
+      "earliest_departure": "2027-01-03",
       "latest_departure": "2027-01-09",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -4367,7 +3799,7 @@
       },
       "available_from": "2026-12-31",
       "available_to": "2027-01-06",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-05",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -4619,89 +4051,6 @@
       "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
-      "id": "134377",
-      "reference": "RLC134377",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Christchurch to Auckland",
-      "region": "NZ",
-      "region_slug": "new-zealand",
-      "vehicles_available": 16,
-      "pickup": {
-        "id": "21",
-        "name": "Christchurch",
-        "state": "NZ_CAN",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -43.5320301,
-        "longitude": 172.636648
-      },
-      "dropoff": {
-        "id": "22",
-        "name": "Auckland",
-        "state": "NZ_AUK",
-        "region": "NZ",
-        "region_slug": "new-zealand",
-        "latitude": -36.8508827,
-        "longitude": 174.7644881
-      },
-      "available_from": "2027-01-20",
-      "available_to": "2027-02-01",
-      "earliest_departure": "2027-01-20",
-      "latest_departure": "2027-01-30",
-      "hire_unit_type": "DAY",
-      "rate_per_unit": {
-        "amount": 1.0,
-        "currency": "NZD"
-      },
-      "included_units": 4,
-      "minimum_hire_units": 3,
-      "extra_units_allowed": 3,
-      "extra_unit_rate": {
-        "amount": 150.0,
-        "currency": "NZD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 64.0,
-        "currency": "NZD"
-      },
-      "distance_allowed": 1350,
-      "measurement": "METRIC",
-      "is_ferry_required": true,
-      "vehicle": {
-        "type": "MOTOR_HOME",
-        "name": "2 Berth Motorhome",
-        "brand": null,
-        "model": null,
-        "code": "2RE",
-        "seatbelts": 2,
-        "sleeps": 2,
-        "fuel": "DIESEL",
-        "transmission": "AUTOMATIC",
-        "self_contained": true,
-        "has_kitchen": true,
-        "image": "https://assets.imoova.com/352299/media-libraryfncdnbrpqh3rft7uQkG"
-      },
-      "supplier": "Britz NZ",
-      "inclusions": [
-        {
-          "type": "FERRY",
-          "value": null,
-          "description": "Free ferry for vehicle and one driver.",
-          "has_free_tank": false
-        },
-        {
-          "type": "FUEL",
-          "value": null,
-          "description": null,
-          "has_free_tank": true
-        }
-      ],
-      "deal_link": "https://www.imoova.com/relocations/deal/christchurch-to-auckland-RLC134377",
-      "region_link": "https://www.imoova.com/relocations/new-zealand"
-    },
-    {
       "id": "134379",
       "reference": "RLC134379",
       "type": "RELOCATION",
@@ -4870,7 +4219,7 @@
       },
       "available_from": "2026-12-31",
       "available_to": "2027-01-15",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-14",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5010,7 +4359,7 @@
       },
       "available_from": "2026-12-31",
       "available_to": "2027-01-31",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5129,7 +4478,7 @@
       "route": "Proserpine to Cairns",
       "region": "AU",
       "region_slug": "australia",
-      "vehicles_available": 6,
+      "vehicles_available": 5,
       "pickup": {
         "id": "116",
         "name": "Proserpine",
@@ -5220,7 +4569,7 @@
       },
       "available_from": "2026-12-31",
       "available_to": "2027-01-31",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5290,7 +4639,7 @@
       },
       "available_from": "2026-11-03",
       "available_to": "2027-01-31",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-30",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5367,7 +4716,7 @@
       },
       "available_from": "2026-12-30",
       "available_to": "2027-01-09",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-08",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -5668,7 +5017,7 @@
       },
       "available_from": "2026-09-20",
       "available_to": "2027-01-31",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-26",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -6620,7 +5969,7 @@
       "route": "Elkhart to Seattle",
       "region": "US",
       "region_slug": "usa",
-      "vehicles_available": 39,
+      "vehicles_available": 38,
       "pickup": {
         "id": "115",
         "name": "Elkhart",
@@ -7865,7 +7214,7 @@
       },
       "available_from": "2026-12-11",
       "available_to": "2027-01-08",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-07",
       "hire_unit_type": "NIGHT",
       "rate_per_unit": {
@@ -8152,7 +7501,7 @@
       },
       "available_from": "2026-11-19",
       "available_to": "2027-01-06",
-      "earliest_departure": "2027-01-01",
+      "earliest_departure": "2027-01-02",
       "latest_departure": "2027-01-05",
       "hire_unit_type": "TWENTY_FOUR_HOURS",
       "rate_per_unit": {
@@ -8991,9 +8340,9 @@
         "longitude": 174.7644881
       },
       "available_from": "2027-01-14",
-      "available_to": "2027-01-21",
+      "available_to": "2027-01-31",
       "earliest_departure": "2027-01-14",
-      "latest_departure": "2027-01-21",
+      "latest_departure": "2027-01-31",
       "hire_unit_type": "DAY",
       "rate_per_unit": {
         "amount": 1.0,
@@ -9001,7 +8350,7 @@
       },
       "included_units": 5,
       "minimum_hire_units": 0,
-      "extra_units_allowed": 5,
+      "extra_units_allowed": 10,
       "extra_unit_rate": {
         "amount": 60.0,
         "currency": "NZD"
@@ -9032,7 +8381,7 @@
       "inclusions": [
         {
           "type": "FUEL",
-          "value": 20000,
+          "value": 25000,
           "description": "Refund against receipts",
           "has_free_tank": false
         }
@@ -9436,76 +8785,6 @@
       ],
       "deal_link": "https://www.imoova.com/relocations/deal/calgary-to-seattle-RLC134025",
       "region_link": "https://www.imoova.com/relocations/canada"
-    },
-    {
-      "id": "134027",
-      "reference": "RLC134027",
-      "type": "RELOCATION",
-      "status": "READY",
-      "route": "Brisbane to Gold Coast",
-      "region": "AU",
-      "region_slug": "australia",
-      "vehicles_available": 10,
-      "pickup": {
-        "id": "73",
-        "name": "Brisbane",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -27.4704528,
-        "longitude": 153.0260341
-      },
-      "dropoff": {
-        "id": "67",
-        "name": "Gold Coast",
-        "state": "AU_QLD",
-        "region": "AU",
-        "region_slug": "australia",
-        "latitude": -28.016667,
-        "longitude": 153.4
-      },
-      "available_from": "2026-12-28",
-      "available_to": "2027-01-02",
-      "earliest_departure": "2027-01-01",
-      "latest_departure": "2027-01-01",
-      "hire_unit_type": "TWENTY_FOUR_HOURS",
-      "rate_per_unit": {
-        "amount": 5.0,
-        "currency": "AUD"
-      },
-      "included_units": 1,
-      "minimum_hire_units": 1,
-      "extra_units_allowed": 0,
-      "extra_unit_rate": {
-        "amount": 120.0,
-        "currency": "AUD"
-      },
-      "retail_rate": null,
-      "booking_fee": {
-        "amount": 59.0,
-        "currency": "AUD"
-      },
-      "distance_allowed": null,
-      "measurement": "METRIC",
-      "is_ferry_required": false,
-      "vehicle": {
-        "type": "CAR",
-        "name": "Best Car Available",
-        "brand": null,
-        "model": null,
-        "code": "XXAR",
-        "seatbelts": 5,
-        "sleeps": null,
-        "fuel": "GASOLINE",
-        "transmission": "AUTOMATIC",
-        "self_contained": null,
-        "has_kitchen": null,
-        "image": "https://assets.imoova.com/332216/media-libraryaov0fgqa8vqof94Ig7a"
-      },
-      "supplier": "Redspot",
-      "inclusions": [],
-      "deal_link": "https://www.imoova.com/relocations/deal/brisbane-to-gold-coast-RLC134027",
-      "region_link": "https://www.imoova.com/relocations/australia"
     },
     {
       "id": "134172",
